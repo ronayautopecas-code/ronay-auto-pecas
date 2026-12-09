@@ -1072,5 +1072,197 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
       "☀️ <strong>Proteção UV:</strong> Protege contra os raios UV."
     ],
     aplicacao: "1. Limpe e seque a superfície.<br>2. Aplique uma pequena quantidade com aplicador de espuma, sem deixar manchas.<br>3. Continue até a restauração completa.<br>💡 <strong>Dica:</strong> Em plásticos muito ressecados, faça duas aplicações."
+  },
+  "aplicador": {
+    nomeCard: "Aplicador de Espuma Zacs",
+    titulo: "Aplicador de Espuma Zacs",
+    subtitulo: "Acessório de Aplicação • Linha Zacs",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/aplicador.webp",
+    descricao: "Aplicador de espuma redondo para espalhar ceras, selantes, renovadores de plásticos e produtos de acabamento de forma uniforme.",
+    beneficios: [
+      "🧽 <strong>Espuma Macia:</strong> Espalha o produto de forma uniforme.",
+      "🎯 <strong>Controle:</strong> Formato redondo, fácil de segurar.",
+      "🔧 <strong>Versátil:</strong> Ceras, selantes, plásticos e couro.",
+      "♻️ <strong>Reutilizável:</strong> Pode ser lavado e usado várias vezes."
+    ],
+    aplicacao: "1. Aplique uma pequena quantidade do produto no aplicador.<br>2. Espalhe na superfície com movimentos uniformes.<br>3. Após o uso, lave com água e sabão neutro e deixe secar à sombra."
+  },
+  "aplicadorpneu": {
+    nomeCard: "Aplicador de Pretinho para Pneus Vintex",
+    titulo: "Aplicador de Pretinho para Pneus",
+    subtitulo: "Linha Vintex by Vonixx • Acessório para Pneus",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/aplicadorpneu.webp",
+    descricao: "Aplicador de espuma com formato anatômico curvo, que acompanha o perfil do pneu e facilita a aplicação de pretinhos, revitalizadores e selantes de pneus sem sujar as mãos.",
+    beneficios: [
+      "🛞 <strong>Formato Curvo:</strong> Acompanha a lateral do pneu.",
+      "✋ <strong>Pegada Firme:</strong> Aplicação sem sujar as mãos.",
+      "🎯 <strong>Uniformidade:</strong> Espalha o produto sem falhas.",
+      "♻️ <strong>Reutilizável:</strong> Pode ser lavado após o uso."
+    ],
+    aplicacao: "1. Com o pneu limpo e seco, aplique o produto no aplicador.<br>2. Espalhe pela lateral do pneu de forma uniforme.<br>3. Após o uso, lave com água e deixe secar."
+  },
+  "escovacorrente": {
+    nomeCard: "Escova para Limpeza de Corrente de Moto Vonixx",
+    titulo: "Escova para Limpeza de Corrente de Moto",
+    subtitulo: "Linha Vonixx • Acessório para Motos",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/escovacorrente.webp",
+    descricao: "Escova com cabeça de três lados que envolve a corrente e limpa as laterais e a parte de cima ao mesmo tempo. A outra ponta tem cerdas para coroa, pinhão e cantos.",
+    beneficios: [
+      "🏍️ <strong>Três Lados:</strong> Limpa a corrente por cima e pelas laterais.",
+      "🖌️ <strong>Ponta Extra:</strong> Cerdas para coroa, pinhão e cantos.",
+      "⚡ <strong>Agilidade:</strong> Limpeza mais rápida da relação.",
+      "✋ <strong>Cabo Ergonômico:</strong> Fácil de manusear."
+    ],
+    aplicacao: "1. Aplique um desengraxante na corrente.<br>2. Encaixe a escova na corrente e gire a roda devagar.<br>3. Use a ponta de cerdas na coroa e no pinhão.<br>4. Enxágue, seque e lubrifique a corrente."
+  },
+  "escovafuroroda": {
+    nomeCard: "Escova para Limpeza de Furo de Rodas Vintex",
+    titulo: "Escova para Limpeza de Furo de Rodas",
+    subtitulo: "Linha Vintex by Vonixx • Acessório para Rodas",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/escovafuroroda.webp",
+    descricao: "Escova longa de cerdas macias para limpar o interior das rodas, entre os raios e atrás deles, alcançando áreas onde a mão não chega.",
+    beneficios: [
+      "📏 <strong>Haste Longa:</strong> Alcança o fundo da roda.",
+      "🧽 <strong>Cerdas Macias:</strong> Limpa sem agredir a roda.",
+      "🛞 <strong>Entre os Raios:</strong> Ideal para furos e cantos.",
+      "✋ <strong>Cabo Emborrachado:</strong> Pegada firme e confortável."
+    ],
+    aplicacao: "1. Aplique o limpador de rodas na roda fria.<br>2. Passe a escova entre os raios e no interior da roda.<br>3. Enxágue a roda e a escova com bastante água."
+  },
+  "escovapneu": {
+    nomeCard: "Escova para Limpeza de Pneus Vonixx",
+    titulo: "Escova para Limpeza de Pneus",
+    subtitulo: "Linha Vonixx • Acessório para Pneus",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/escovapneu.webp",
+    descricao: "Escova de cerdas firmes com cabo ergonômico emborrachado, para esfregar a lateral dos pneus e remover sujeira, resíduos e o pretinho antigo.",
+    beneficios: [
+      "💪 <strong>Cerdas Firmes:</strong> Removem a sujeira impregnada.",
+      "✋ <strong>Cabo Ergonômico:</strong> Emborrachado e confortável.",
+      "🛞 <strong>Para Pneus:</strong> Ideal com limpadores de pneus.",
+      "♻️ <strong>Durável:</strong> Resistente a produtos de limpeza."
+    ],
+    aplicacao: "1. Aplique o limpador de pneus no pneu.<br>2. Esfregue com a escova até a sujeira se soltar.<br>3. Enxágue com bastante água."
+  },
+  "intense": {
+    nomeCard: "Intense Renovador de Plásticos Internos 500ml Vonixx",
+    titulo: "Intense Renovador de Plásticos Internos 500ml",
+    subtitulo: "Linha Vonixx • Renovador com Proteção UV",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/intense.webp",
+    descricao: "O Intense é um renovador de plásticos internos com proteção UV e fácil aplicação. Sua fórmula equilibrada entrega acabamento natural e toque seco, com durabilidade de até 6 meses. Uso somente na parte interna do veículo.",
+    beneficios: [
+      "☀️ <strong>Proteção UV:</strong> Protege os plásticos internos.",
+      "✋ <strong>Toque Seco:</strong> Acabamento natural e acetinado.",
+      "⏳ <strong>Durabilidade:</strong> Até 6 meses.",
+      "⚡ <strong>Pronto para Uso:</strong> Fácil aplicação."
+    ],
+    aplicacao: "1. Certifique-se de que a superfície está limpa e seca.<br>2. Aplique uma pequena quantidade com aplicador de microfibra.<br>3. Espalhe até cobrir toda a peça.<br>4. Remova excesso ou manchas com microfibra limpa e seca."
+  },
+  "izer": {
+    nomeCard: "Izer Descontaminante Ferroso Vonixx",
+    titulo: "Izer Descontaminante Ferroso",
+    subtitulo: "Linha Vonixx • Descontaminação Ferrosa de pH Neutro",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L",
+    imagem: "img/izer.webp",
+    descricao: "O Izer é um descontaminante ferroso de pH neutro. Remove a fuligem de freio oxidada das rodas e a oxidação ferrosa da pintura e de outras partes externas. Também ajuda a tirar pontos de ferrugem de cromados e renova partes metálicas do motor.",
+    beneficios: [
+      "🛞 <strong>Rodas:</strong> Remove fuligem de freio oxidada.",
+      "🚗 <strong>Pintura:</strong> Elimina oxidação ferrosa.",
+      "✨ <strong>Cromados:</strong> Ajuda a remover pontos de ferrugem.",
+      "⚖️ <strong>pH Neutro:</strong> Descontaminação segura."
+    ],
+    aplicacao: "1. Verifique se a superfície está fria.<br>2. Pulverize uma pequena quantidade.<br>3. Aguarde 2 a 3 minutos até aparecer a cor roxa.<br>4. Esfregue com escova, pincel ou luva de microfibra.<br>5. Enxágue com lavadora de alta pressão.<br>⚠️ <strong>Atenção:</strong> Não indicado para superfícies zincadas."
+  },
+  "kit3panos": {
+    nomeCard: "Kit 3 Panos de Microfibra Vintex 40x35cm 220gsm",
+    titulo: "Kit 3 Panos de Microfibra Vintex 40x35cm 220gsm",
+    subtitulo: "Linha Vintex by Vonixx • Kit Multiuso",
+    status: "✔ Pronta Entrega",
+    tamanho: "3 panos • 40 × 35 cm • 220gsm",
+    imagem: "img/kit3panos.webp",
+    descricao: "Kit com 3 panos de microfibra Vintex de 40 × 35 cm e 220gsm, para limpeza geral, remoção de produtos e acabamento na estética automotiva.",
+    beneficios: [
+      "📦 <strong>Kit:</strong> 3 panos.",
+      "📏 <strong>Medida:</strong> 40 × 35 cm.",
+      "⚖️ <strong>Gramatura:</strong> 220gsm.",
+      "🧽 <strong>Multiuso:</strong> Limpeza interna e externa."
+    ],
+    aplicacao: "1. Use seco para acabamento ou levemente úmido para limpeza.<br>2. Lave separado de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
+  },
+  "kit3tacos": {
+    nomeCard: "Kit 3 Tacos Aplicadores",
+    titulo: "Kit 3 Tacos Aplicadores",
+    subtitulo: "Acessório de Aplicação • Kit com 3 Unidades",
+    status: "✔ Pronta Entrega",
+    tamanho: "Kit com 3 tacos",
+    imagem: "img/kit3tacos.webp",
+    descricao: "Kit com 3 tacos aplicadores de espuma com face revestida, para a aplicação uniforme de vitrificadores, coatings e outros produtos de acabamento.",
+    beneficios: [
+      "📦 <strong>Kit:</strong> 3 tacos aplicadores.",
+      "🎯 <strong>Aplicação Uniforme:</strong> Base firme e plana.",
+      "✋ <strong>Pegada Fácil:</strong> Formato retangular.",
+      "💎 <strong>Indicado para:</strong> Vitrificadores e coatings."
+    ],
+    aplicacao: "1. Envolva o taco com a microfibra suede, se o produto pedir.<br>2. Aplique algumas gotas do produto.<br>3. Espalhe em movimentos cruzados, área por área."
+  },
+  "lavaautos": {
+    nomeCard: "Lava Autos Vintex Shampoo Automotivo pH Neutro",
+    titulo: "Lava Autos Vintex Shampoo Automotivo pH Neutro",
+    subtitulo: "Linha Vintex by Vonixx • Shampoo Automotivo",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L • 5L",
+    imagem: "img/lavaautos.webp",
+    descricao: "Shampoo automotivo Vintex de pH neutro, concentrado, para a lavagem do veículo com segurança para a pintura.",
+    beneficios: [
+      "⚖️ <strong>pH Neutro:</strong> Seguro para a pintura.",
+      "⚡ <strong>Concentrado:</strong> Bom rendimento.",
+      "🫧 <strong>Espuma:</strong> Lavagem suave e eficiente.",
+      "🚗 <strong>Uso Geral:</strong> Carros, motos e utilitários."
+    ],
+    aplicacao: "1. Faça a pré-lavagem para retirar o excesso de sujeira.<br>2. Dilua no balde conforme indicado no rótulo.<br>3. Lave com luva de microfibra, de cima para baixo.<br>4. Enxágue bem e seque."
+  },
+  "limpavidros": {
+    nomeCard: "Limpa Vidros Vintex 500ml",
+    titulo: "Limpa Vidros Vintex 500ml",
+    subtitulo: "Linha Vintex by Vonixx • Limpeza e Visibilidade Total",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/limpavidros.webp",
+    descricao: "Limpa vidros Vintex pronto para uso, para limpar vidros e espelhos e deixar a visibilidade total.",
+    beneficios: [
+      "🪟 <strong>Visibilidade:</strong> Limpeza e visibilidade total.",
+      "🧽 <strong>Limpeza:</strong> Remove gordura e marcas.",
+      "⚡ <strong>Pronto para Uso:</strong> Já vem com gatilho.",
+      "🚗 <strong>Uso:</strong> Vidros e espelhos internos e externos."
+    ],
+    aplicacao: "1. Pulverize no vidro ou na microfibra.<br>2. Espalhe com uma microfibra limpa.<br>3. Finalize com outra microfibra seca."
+  },
+  "luster": {
+    nomeCard: "Luster Cera Limpadora Spray 500ml Vonixx",
+    titulo: "Luster Cera Limpadora Spray com SiO2 e Carnaúba 500ml",
+    subtitulo: "Linha Vonixx • Limpeza Leve, Brilho e Proteção",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/luster.webp",
+    descricao: "A Luster é uma cera spray que combina limpeza leve, brilho e proteção em um só produto. Une a carnaúba, que dá brilho quente, ao SiO2, que oferece resistência, com proteção de até 3 meses.",
+    beneficios: [
+      "⭐ <strong>Brilho Profundo:</strong> Toque liso no acabamento.",
+      "🛡️ <strong>Proteção:</strong> Até 3 meses.",
+      "💧 <strong>Hidrofóbica:</strong> Camada que repele a água.",
+      "🧽 <strong>Limpeza Leve:</strong> Remove marcas d'água leves."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado e seco, pulverize em áreas de até 60 × 60 cm.<br>3. Espalhe com uma microfibra limpa e seca.<br>4. Finalize logo em seguida com outra microfibra seca."
   }
 }
