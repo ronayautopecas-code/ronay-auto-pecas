@@ -3,7 +3,7 @@
 // Na página de um produto (produto.html) também coloca, abaixo do "Cotar no WhatsApp",
 // o botão "Tirar dúvida sobre este produto", já com o nome do produto na mensagem.
 (function () {
-  const WHATSAPP = "5511985823312";
+  const WHATSAPP = "5511947877735";
 
   function linkZap(texto) {
     return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
