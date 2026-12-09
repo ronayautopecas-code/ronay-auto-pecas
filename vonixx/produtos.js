@@ -448,5 +448,309 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
       "✨ <strong>Alta Eficiência:</strong> Limpeza versátil e de alta eficiência."
     ],
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Pulverize a solução na superfície.<br>3. Esfregue até desprender a sujeira."
+  },
+  "sinergypaint": {
+    nomeCard: "Sinergy Paint Coating Spray para Pintura 500ml Vonixx",
+    titulo: "Sinergy Paint Coating Spray para Pintura 500ml",
+    subtitulo: "Linha Vonixx • Coating Spray com Tecnologia Carbosiloxy",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/sinergypaint.webp",
+    descricao: "O Sinergy Paint é um coating spray de fácil aplicação, desenvolvido para a pintura de automóveis, com proteção de até 12 meses. Usa a tecnologia exclusiva Carbosiloxy, em que o carbono atua em sinergia com o silício para formar um filme resistente e super hidrofóbico, com cura média de 60 minutos.",
+    beneficios: [
+      "🛡️ <strong>Alta Durabilidade:</strong> Proteção da pintura por até 12 meses.",
+      "💧 <strong>Super Hidrofóbico:</strong> Filme resistente com tecnologia Carbosiloxy.",
+      "✨ <strong>Brilho e Deslize:</strong> Reduz o atrito, minimiza riscos e promove brilho.",
+      "⚡ <strong>Pronto para Uso:</strong> Não é obrigatório polir antes da aplicação."
+    ],
+    aplicacao: "1. Confirme que a pintura está limpa e seca.<br>2. Aplique uma pequena quantidade em uma microfibra limpa e seca.<br>3. Espalhe com movimentos laterais em áreas de até 60 × 60 cm.<br>4. Após 10 segundos, finalize com outra microfibra limpa e seca.<br>5. Repita até cobrir todo o veículo.<br>⏳ <strong>Cura:</strong> Cerca de 1 hora."
+  },
+  "sinergyplastic": {
+    nomeCard: "Sinergy Plástico Revestimento para Plásticos 500ml Vonixx",
+    titulo: "Sinergy Plástico Revestimento para Plásticos 500ml",
+    subtitulo: "Linha Vonixx • Protetor de Plásticos com Tecnologia Carbosiloxy",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/sinergyplastic.webp",
+    descricao: "O Sinergy Plástico é um protetor à base d'água que combina carbono e silício para proteger os plásticos internos e externos do veículo. Pela tecnologia Carbosiloxy, o carbono fixa o silício duas vezes no plástico, formando uma camada protetora mais durável.",
+    beneficios: [
+      "🛡️ <strong>Plásticos Internos:</strong> Proteção de até 3 anos.",
+      "☀️ <strong>Plásticos Externos:</strong> Proteção de até 5 meses.",
+      "✨ <strong>Acabamento:</strong> Aspecto acetinado.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Certifique-se de que o plástico está limpo e seco.<br>2. Aplique pouca quantidade diretamente no plástico ou em uma microfibra.<br>3. Finalize imediatamente com outra microfibra limpa e seca, espalhando sem deixar manchas ou excesso.<br>4. Confira a uniformidade e repita até concluir.<br>⏳ <strong>Cura:</strong> 1 hora."
+  },
+  "sintra": {
+    nomeCard: "Sintra Fast Limpador Bactericida Vonixx",
+    titulo: "Sintra Fast Limpador Bactericida",
+    subtitulo: "Linha Vonixx • Limpador Bactericida para o Interior do Veículo",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L • 3L • 5L",
+    imagem: "img/sintra.webp",
+    descricao: "O Sintra Fast é um limpador bactericida para o interior de veículos. Remove sujeiras, manchas e odores indesejáveis, deixando o ambiente limpo e com aroma fresco. Indicado para painéis, couro, carpetes e estofados.",
+    beneficios: [
+      "🧼 <strong>Limpeza Completa:</strong> Remove sujeiras, manchas e odores.",
+      "🌿 <strong>Aroma Fresco:</strong> Deixa o interior com cheiro agradável.",
+      "🔬 <strong>Ação Bactericida:</strong> Ação desinfetante com o produto puro em 30 minutos de contato.",
+      "⚡ <strong>Fácil Aplicação:</strong> Pronto para uso, sem esforço físico."
+    ],
+    aplicacao: "1. Pulverize o produto sobre a superfície a ser limpa.<br>2. Esfregue com pincel, escova macia ou aplicador de espuma em movimentos circulares até soltar a sujeira.<br>3. Retire o excesso com microfibra úmida e seque com microfibra seca.<br>🦠 <strong>Desinfecção:</strong> Produto puro, 30 minutos de contato."
+  },
+  "sio2": {
+    nomeCard: "SiO2-PRO Selante Cerâmico Spray 500ml Vonixx",
+    titulo: "SiO2-PRO Selante Cerâmico Spray 500ml",
+    subtitulo: "Linha Vonixx • Manutenção de Vitrificação",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/sio2.webp",
+    descricao: "O SiO2-PRO é um selante cerâmico em spray com tecnologia de sílica (SiO2), que forma uma camada protetora contra radiação UV, poluição e outros agentes ambientais. Indicado para a manutenção de superfícies vitrificadas, com toque aveludado e proteção duradoura.",
+    beneficios: [
+      "💧 <strong>Hidrofobia:</strong> Maior poder hidrofóbico.",
+      "✨ <strong>Acabamento:</strong> Toque aveludado e melhor acabamento.",
+      "⭐ <strong>Brilho:</strong> Mais brilho por até 3 meses.",
+      "🛡️ <strong>Durabilidade:</strong> Até 4 meses de proteção na pintura."
+    ],
+    aplicacao: "1. Garanta que a superfície esteja limpa e seca.<br>2. Agite bem antes do uso.<br>3. Pulverize uma névoa leve em áreas de até 60 × 60 cm.<br>4. Finalize com microfibra limpa e seca, virando-a com frequência.<br>5. Repita até cobrir todo o veículo. Se surgirem manchas, repita o passo 4."
+  },
+  "strike": {
+    nomeCard: "Strike Removedor de Piche e Cola Vonixx",
+    titulo: "Strike Removedor de Piche e Cola",
+    subtitulo: "Linha Vonixx • Removedor de Piche e Resíduos de Adesivos",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L",
+    imagem: "img/strike.webp",
+    descricao: "O Strike é um produto de fórmula balanceada à base de solvente de laranja, que remove piche e a maioria dos resíduos de colas de adesivos e etiquetas autocolantes. Ecologicamente correto, não prejudica o verniz e não causa manchas.",
+    beneficios: [
+      "🍊 <strong>Solvente de Laranja:</strong> Fórmula ecologicamente correta.",
+      "🧽 <strong>Remoção Eficiente:</strong> Remove piche, colas de adesivos e etiquetas.",
+      "🛡️ <strong>Seguro para o Verniz:</strong> Não prejudica o verniz e não mancha.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Pulverize uma pequena quantidade na área a ser limpa.<br>2. Aguarde 1 minuto e esfregue com pincel ou microfibra até a contaminação se soltar.<br>3. Pulverize água em abundância e continue esfregando.<br>4. Seque com uma microfibra limpa e seca.<br>⚠️ <strong>Atenção:</strong> Faça um teste em uma pequena área antes. Não use em faróis ou policarbonato."
+  },
+  "toalha": {
+    nomeCard: "Toalha de Microfibra Vintex 40x40cm 350gsm",
+    titulo: "Toalha de Microfibra Vintex 40x40cm 350gsm",
+    subtitulo: "Linha Vintex by Vonixx • Toalha de Microfibra",
+    status: "✔ Pronta Entrega",
+    tamanho: "40 × 40 cm • 350gsm",
+    imagem: "img/toalha.webp",
+    descricao: "Toalha de microfibra Vintex 40 × 40 cm com gramatura de 350gsm, para limpeza, secagem e acabamento na estética automotiva.",
+    beneficios: [
+      "📏 <strong>Medida:</strong> 40 × 40 cm.",
+      "⚖️ <strong>Gramatura:</strong> 350gsm.",
+      "🧽 <strong>Versatilidade:</strong> Uso em limpeza, secagem e acabamento.",
+      "✨ <strong>Microfibra:</strong> Tecido macio para a pintura."
+    ],
+    aplicacao: "1. Use a toalha limpa e seca para acabamento ou levemente úmida para limpeza.<br>2. Lave separada de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
+  },
+  "v10": {
+    nomeCard: "V10 Polidor de Corte 500ml Vonixx",
+    titulo: "V10 Polidor de Corte 500ml",
+    subtitulo: "Linha Vonixx Asiática • Corte para Vernizes Macios",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/v10.webp",
+    descricao: "O V10 é um polidor de corte com fórmula exclusiva para pinturas de verniz macio. Remove riscos de lixa P1.200 a P1.500 e elimina riscos profundos e oxidações em pinturas negligenciadas, com corte controlado, bom acabamento e baixa formação de pó.",
+    beneficios: [
+      "⚡ <strong>Alto Corte:</strong> Remove riscos de lixa P1.200 a P1.500 e oxidações.",
+      "🎯 <strong>Corte Controlado:</strong> Trabalha por longos períodos sem empastar.",
+      "✨ <strong>Acabamento:</strong> Excelente brilho e acabamento.",
+      "🌫️ <strong>Pouco Pó:</strong> Baixa formação de pó residual."
+    ],
+    aplicacao: "1. Agite bem e limpe a superfície.<br>2. Use politriz com boina de corte.<br>3. Aplique produto para uma área de 50 × 50 cm e pola com pressão moderada até o brilho desejado.<br>4. Repita se necessário e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 1.200 a 1.400 rpm | Roto orbital 2.800 a 3.520 opm."
+  },
+  "v20": {
+    nomeCard: "V20 Polidor de Refino 500ml Vonixx",
+    titulo: "V20 Polidor de Refino 500ml",
+    subtitulo: "Linha Vonixx Asiática • Refino para Vernizes Macios",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/v20.webp",
+    descricao: "O V20 é um polidor de refino da linha asiática, para pinturas com verniz macio. Remove marcas de lixa P2.000 a P2.500, arranhões da mesma profundidade, marcas da etapa de corte e microrriscos.",
+    beneficios: [
+      "🎯 <strong>Refino:</strong> Remove marcas da etapa de corte e microrriscos.",
+      "✨ <strong>Acabamento:</strong> Excelente acabamento e brilho.",
+      "🚗 <strong>Verniz Macio:</strong> Indicado para vernizes asiáticos ou macios.",
+      "🔧 <strong>Versátil:</strong> Pintura, cromados, black piano e rodas."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Limpe bem a superfície.<br>3. Use boina de espuma média e pola com pressão moderada até o brilho desejado.<br>4. Repita se necessário e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 1.000 a 1.200 rpm | Roto orbital 2.240 a 2.880 opm."
+  },
+  "v30": {
+    nomeCard: "V30 Polidor de Lustro 500ml Vonixx",
+    titulo: "V30 Polidor de Lustro 500ml",
+    subtitulo: "Linha Vonixx Asiática • Lustro para Vernizes Macios",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/v30.webp",
+    descricao: "O V30 é um composto de lustro da linha asiática, feito para pinturas com verniz macio. Elimina hologramas e marcas superficiais na etapa de lustro e entrega brilho intenso e profundo.",
+    beneficios: [
+      "⭐ <strong>Brilho Profundo:</strong> Elimina hologramas e marcas superficiais.",
+      "✨ <strong>Acabamento:</strong> Excelente acabamento final.",
+      "🚗 <strong>Verniz Macio:</strong> Indicado para vernizes asiáticos ou macios.",
+      "💡 <strong>Rendimento:</strong> Alto rendimento, pronto para uso."
+    ],
+    aplicacao: "1. Agite bem e confirme que a superfície está limpa e fria.<br>2. Com a politriz desligada, espalhe uma pequena quantidade na área.<br>3. Use boina de lustro e trabalhe áreas de 50 × 50 cm com leve pressão.<br>4. Observe o brilho e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 800 a 1.000 rpm | Roto orbital 1.600 a 2.240 opm."
+  },
+  "v40": {
+    nomeCard: "V40 Polidor 4 em 1 500ml Vonixx",
+    titulo: "V40 Polidor 4 em 1 500ml",
+    subtitulo: "Linha Vonixx Asiática • Polidor 4 em 1 para Vernizes Macios",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/v40.webp",
+    descricao: "O V40 é um polidor 4 em 1 para vernizes asiáticos ou macios. Pode ser usado nas três etapas do polimento, trocando apenas a boina, e deixa uma leve proteção de cera de carnaúba.",
+    beneficios: [
+      "🔄 <strong>4 em 1:</strong> Corte, refino e lustro trocando só a boina.",
+      "✨ <strong>Acabamento:</strong> Excelente acabamento.",
+      "🛡️ <strong>Carnaúba:</strong> Deixa leve proteção de cera de carnaúba.",
+      "🎨 <strong>Universal:</strong> Para qualquer cor, inclusive repintura."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Certifique-se de que a superfície está limpa e seca.<br>3. Escolha a boina conforme a etapa e aplique o produto na peça.<br>4. Pola áreas de até 50 × 50 cm com pressão moderada até o brilho desejado.<br>⚙️ <strong>Velocidade:</strong> Rotativa 800 a 1.400 rpm | Roto orbital 1.600 a 4.800 opm."
+  },
+  "vcut": {
+    nomeCard: "V-Cut Polidor de Corte e Refino 500ml Vonixx",
+    titulo: "V-Cut Polidor de Corte e Refino 500ml",
+    subtitulo: "Linha Vonixx VHP • Corte para Vernizes Duros (E1 > E2)",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/vcut.webp",
+    descricao: "O V-Cut é um polidor de alto poder de corte para vernizes duros, desenvolvido com a tecnologia VHP (Voxer Hybrid Polish). Remove com rapidez as marcas de lixa 1200 e entrega um corte refinado com acabamento de alto nível.",
+    beneficios: [
+      "⚡ <strong>Alto Corte:</strong> Excepcional poder de corte em vernizes duros.",
+      "✨ <strong>Acabamento:</strong> Corte refinado e acabamento de alto nível.",
+      "🌫️ <strong>Sem Pó:</strong> Não gera pó.",
+      "🌿 <strong>VOC Free:</strong> Livre de compostos orgânicos voláteis."
+    ],
+    aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até obter o brilho desejado.<br>4. Limpe com microfibra limpa e seca. Repita se necessário."
+  },
+  "veco": {
+    nomeCard: "V-Eco Fast Lavagem Ecológica 500ml Vonixx",
+    titulo: "V-Eco Fast Lavagem Ecológica 500ml",
+    subtitulo: "Linha Vonixx • Lavagem a Seco Biodegradável",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/veco.webp",
+    descricao: "O V-Eco Fast é um produto biodegradável e ecologicamente correto para lavagem de veículos. Combina tensoativos, solventes ecológicos e cera de carnaúba para uma limpeza eficaz, com menor risco para a pintura, além de brilho e leve proteção.",
+    beneficios: [
+      "🌿 <strong>Ecológico:</strong> Biodegradável e ecologicamente correto.",
+      "🧽 <strong>Limpeza Segura:</strong> Menor chance de riscos na pintura.",
+      "⭐ <strong>Brilho e Proteção:</strong> Contém cera de carnaúba.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Pulverize em uma área de até 60 × 60 cm.<br>2. Remova a sujeira com microfibra em movimentos laterais.<br>3. Reaplique em menor quantidade e faça o acabamento com microfibra limpa e seca.<br>Obs.: Em caso de manchas, repita a operação."
+  },
+  "verniz": {
+    nomeCard: "Verniz de Motor 1,5L Vonixx",
+    titulo: "Verniz de Motor 1,5L",
+    subtitulo: "Linha Vonixx • Filme de Proteção para o Cofre do Motor",
+    status: "✔ Pronta Entrega",
+    tamanho: "1,5L",
+    imagem: "img/verniz.webp",
+    descricao: "O Verniz de Motor protege, dá brilho e renova partes metálicas, plásticas, pintadas e mangueiras de borracha do cofre do motor. Forma um filme levemente lubrificado que penetra em locais de difícil acesso. Também pode ser usado em chassi e caixas de rodas.",
+    beneficios: [
+      "✨ <strong>Brilho e Renovação:</strong> Renova as superfícies do cofre do motor.",
+      "🛡️ <strong>Proteção:</strong> Contra ressecamento e oxidação.",
+      "🔥 <strong>Resistente ao Calor:</strong> Suporta altas temperaturas.",
+      "⏳ <strong>Durabilidade:</strong> Até 6 meses de proteção."
+    ],
+    aplicacao: "1. Certifique-se de que a superfície está limpa e seca.<br>2. Use pistola ou pulverizador resistente a solventes.<br>3. Aplique uma névoa leve até cobrir a peça.<br>4. Aguarde secar por alguns minutos.<br>5. Para acabamento mais fosco, remova o excesso com microfibra."
+  },
+  "vernizspray": {
+    nomeCard: "Verniz de Motor Spray Aerossol Vonixx",
+    titulo: "Verniz de Motor Spray Aerossol",
+    subtitulo: "Linha Vonixx • Filme de Proteção para o Cofre do Motor",
+    status: "✔ Pronta Entrega",
+    tamanho: "440 ml spray",
+    imagem: "img/vernizspray.webp",
+    descricao: "O Verniz de Motor em spray protege, dá brilho e renova as superfícies do cofre do motor, como partes metálicas e plásticas, superfícies pintadas e mangueiras de borracha. Forma um filme levemente lubrificado, resistente a altas temperaturas, com proteção de até 6 meses.",
+    beneficios: [
+      "✨ <strong>Brilho e Renovação:</strong> Renova as superfícies do motor.",
+      "🔥 <strong>Resistente ao Calor:</strong> Suporta altas temperaturas.",
+      "💧 <strong>Filme Protetor:</strong> Película levemente lubrificada.",
+      "⏳ <strong>Durabilidade:</strong> Até 6 meses de proteção."
+    ],
+    aplicacao: "1. Verifique se a superfície está limpa, seca e fria.<br>2. Aplique uma névoa leve até cobrir a peça.<br>3. Aguarde secar por 15 minutos.<br>4. Para acabamento mais fosco, remova o excesso com microfibra.<br>⚠️ <strong>Importante:</strong> Aplique em ambiente aberto e com o motor desligado."
+  },
+  "verse": {
+    nomeCard: "Verse Protetor de Plásticos, Borrachas e Motores Vonixx",
+    titulo: "Verse Protetor de Plásticos, Borrachas e Motores",
+    subtitulo: "Linha Vonixx • Renovador de Plásticos à Base d'Água",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/verse.webp",
+    descricao: "O Verse é um renovador de plásticos à base d'água que condiciona o material e ajuda a protegê-lo da radiação UV. Pode ser usado em plásticos, borrachas e superfícies metálicas, especialmente no compartimento do motor e no chassi.",
+    beneficios: [
+      "🔧 <strong>Versátil:</strong> Plásticos, borrachas e metais.",
+      "☀️ <strong>Proteção UV:</strong> Condiciona e protege contra raios UV.",
+      "💧 <strong>Diluível:</strong> Diluição ajustável conforme a superfície.",
+      "🌿 <strong>Base d'Água:</strong> Fórmula à base d'água."
+    ],
+    aplicacao: "1. Limpe bem a superfície.<br>2. Dilua conforme a tabela do rótulo e coloque em um pulverizador.<br>3. Pulverize e faça o acabamento com aplicador de espuma ou microfibra.<br>🧪 <strong>Diluição:</strong> Use água limpa. A solução diluída dura no máximo 10 dias."
+  },
+  "vexus": {
+    nomeCard: "Vexus Limpador de Rodas e Motores Vonixx",
+    titulo: "Vexus Limpador de Rodas e Motores",
+    subtitulo: "Linha Vonixx • Limpador de Alta Performance",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 5L",
+    imagem: "img/vexus.webp",
+    descricao: "O Vexus é um limpador de alta performance para rodas e motores. Remove a sujeira sem agredir plástico, pintura, borracha ou metal.",
+    beneficios: [
+      "⚡ <strong>Limpeza Rápida:</strong> Limpeza rápida e eficiente.",
+      "🛡️ <strong>Não Agride:</strong> Seguro para plástico, pintura, borracha e metal.",
+      "🔧 <strong>Rodas e Motores:</strong> Desenvolvido para as duas aplicações.",
+      "✅ <strong>Segurança:</strong> Mais segurança durante a limpeza."
+    ],
+    aplicacao: "1. Pulverize uma pequena quantidade na superfície fria.<br>2. Esfregue com escova ou pincel até a sujeira se soltar.<br>3. Enxágue com jato d'água e seque."
+  },
+  "vfinish": {
+    nomeCard: "V-Finish Polidor de Super Lustro 500ml Vonixx",
+    titulo: "V-Finish Polidor de Super Lustro 500ml",
+    subtitulo: "Linha Vonixx VHP • Lustro para Vernizes Duros (E3+)",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/vfinish.webp",
+    descricao: "O V-Finish é um composto polidor de lustro com alta lubrificação, desenvolvido com a tecnologia VHP (Voxer Hybrid Polish). Entrega brilho intenso e acabamento de alta qualidade em vernizes duros.",
+    beneficios: [
+      "⭐ <strong>Alto Brilho:</strong> Grande poder de brilho.",
+      "✨ <strong>Acabamento:</strong> Acabamento impecável.",
+      "💧 <strong>Lubrificação:</strong> Alta lubrificação durante o uso.",
+      "🌿 <strong>VOC Free:</strong> Livre de compostos orgânicos voláteis."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Aplique uma pequena quantidade com aplicador de espuma, em movimentos circulares.<br>3. Aguarde secar por pelo menos 15 minutos.<br>4. Remova com microfibra limpa e seca até o brilho desejado.<br>⚙️ <strong>Dica:</strong> Para melhor resultado, use roto orbital com boina macia."
+  },
+  "vfloc": {
+    nomeCard: "V-Floc Lava Autos Concentrado Vonixx",
+    titulo: "V-Floc Lava Autos Concentrado",
+    subtitulo: "Linha Vonixx • Shampoo Automotivo pH Neutro",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L • 3L • 5L",
+    imagem: "img/vfloc.webp",
+    descricao: "O V-Floc é um lava autos de alta performance e pH neutro. Sua fórmula tem condicionadores e tensoativos que tornam a lavagem suave e eficiente, reduzindo o atrito e ajudando a evitar microrriscos na pintura.",
+    beneficios: [
+      "⚖️ <strong>pH Neutro:</strong> Seguro para a pintura.",
+      "💧 <strong>Alta Lubrificação:</strong> Melhora o deslize da luva de microfibra.",
+      "✨ <strong>Brilho:</strong> Aspecto de pintura renovada.",
+      "🧼 <strong>Alto Poder de Limpeza:</strong> Limpeza de um shampoo desengraxante."
+    ],
+    aplicacao: "1. Faça a pré-lavagem para retirar o excesso de sujeira.<br>2. Dilua cerca de 10 ml em 4 litros de água.<br>3. Lave com luva de microfibra, de cima para baixo.<br>4. Enxágue até retirar todo o produto e seque.<br>🧪 <strong>Diluição:</strong> Snow Foam 1:20 | Balde 1:400."
+  },
+  "vpolish": {
+    nomeCard: "V-Polish Polidor de Refino e Lustro 500ml Vonixx",
+    titulo: "V-Polish Polidor de Refino e Lustro 500ml",
+    subtitulo: "Linha Vonixx VHP • Refino para Vernizes Duros (E2 > E3)",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/vpolish.webp",
+    descricao: "O V-Polish é um composto polidor de refino fabricado com a tecnologia VHP (Voxer Hybrid Polish). Deixa um acabamento de qualidade em diferentes tipos de verniz e elimina microrriscos com facilidade.",
+    beneficios: [
+      "🎯 <strong>Refino:</strong> Remove microrriscos com facilidade.",
+      "✨ <strong>Acabamento:</strong> Bom acabamento em todos os tipos de verniz.",
+      "🔬 <strong>Tecnologia VHP:</strong> Voxer Hybrid Polish.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até atingir o brilho desejado.<br>4. Retire o excesso com microfibra limpa e seca. Repita se necessário."
   }
 }
