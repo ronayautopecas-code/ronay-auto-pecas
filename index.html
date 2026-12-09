@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Central de Catálogos</title>
+  <title>Central de Catálogos | Ronay Autopeças</title>
   <style>
     * {
       margin: 0;
@@ -64,6 +64,26 @@
       color: #94a3b8;
       font-size: 15px;
       line-height: 1.6;
+    }
+
+    .header-cta {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 9999px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .header-cta:hover {
+      background: #1eb954;
+      transform: translateY(-1px);
     }
 
     /* Container dos Cards */
@@ -190,9 +210,12 @@
 
   <header class="header">
     <div class="header-content">
-      <span class="badge">Portal de Produtos</span>
+      <span class="badge">Ronay Autopeças • Jandira/SP</span>
       <h1>Central de Catálogos</h1>
-      <p>Consulte a disponibilidade de produtos, lubrificantes e peças em nosso estoque.</p>
+      <p>Consulte a disponibilidade de produtos de estética, lubrificantes e peças em nosso estoque.</p>
+      <a href="https://wa.me/5511985823312?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20um%20produto%20no%20cat%C3%A1logo." target="_blank" rel="noopener noreferrer" class="header-cta">
+        Cotar ou tirar dúvidas no WhatsApp &rarr;
+      </a>
     </div>
   </header>
 
@@ -219,6 +242,7 @@
 
       <!-- Card 2: Óleos e Fluidos -->
       <a href="oleos/index.html" class="hub-card card-oleos">
+        <div class="card-glow"></div>
         <div class="card-icon" style="width: 52px; height: 52px; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; align-items: center; justify-content: center; padding: 4px; margin-bottom: 18px;">
   <img 
     src="oleos/img/logooleo.jpg" 
@@ -240,13 +264,13 @@
         <div class="card-icon" style="width: 52px; height: 52px; border-radius: 8px; overflow: hidden; background: #ffffff; display: flex; align-items: center; justify-content: center; padding: 4px; margin-bottom: 18px;">
   <img 
     src="pecas/img/logomotor.jpg" 
-    alt="Óleos" 
+    alt="Peças para motor" 
     style="max-width: 100%; max-height: 100%; object-fit: contain; display: block;"
   >
         </div>
         <div class="card-tag">Mecânica & Reposição</div>
         <h2>Peças para motor</h2>
-        <p>Válvulas termostaticas, cebolinha de óleo, pastilha e discos de freio.</p>
+        <p>Válvulas termostáticas, cebolinha de óleo, pastilha e discos de freio.</p>
         <div class="card-footer">
           <span class="btn-action">Acessar Catálogo &rarr;</span>
         </div>
