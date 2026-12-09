@@ -752,5 +752,325 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
       "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
     ],
     aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até atingir o brilho desejado.<br>4. Retire o excesso com microfibra limpa e seca. Repita se necessário."
+  },
+  "luvaretratil": {
+    nomeCard: "Luva de Lavagem com Cabo Retrátil Vonixx",
+    titulo: "Luva de Lavagem com Cabo Retrátil",
+    subtitulo: "Linha Vonixx • Acessório de Lavagem",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/luvaretratil.webp",
+    descricao: "Luva de lavagem em microfibra tipo chenille com cabo retrátil de alumínio e empunhadura de espuma. O cabo ajustável facilita alcançar teto, capô e para-brisa de carros altos, utilitários e caminhonetes.",
+    beneficios: [
+      "📏 <strong>Cabo Retrátil:</strong> Ajusta o comprimento para alcançar áreas altas.",
+      "🧽 <strong>Microfibra Chenille:</strong> Segura a espuma e a sujeira durante a lavagem.",
+      "✋ <strong>Empunhadura:</strong> Cabo com espuma para mais conforto.",
+      "🚙 <strong>Ideal para:</strong> SUVs, utilitários, vans e caminhonetes."
+    ],
+    aplicacao: "1. Ajuste o cabo no comprimento desejado.<br>2. Mergulhe a luva na solução de lava autos.<br>3. Lave de cima para baixo, enxaguando a luva com frequência.<br>4. Após o uso, lave a luva com água e deixe secar à sombra."
+  },
+  "makker": {
+    nomeCard: "Makker 2.0 Maquiador Automotivo 500ml Vonixx",
+    titulo: "Makker 2.0 Maquiador Automotivo 500ml",
+    subtitulo: "Linha Vonixx • Maquiador e Renovador de Pintura",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/makker.webp",
+    descricao: "O Makker 2.0 é um maquiador automotivo que preenche pequenos defeitos e renova pinturas queimadas ou desbotadas. Também dá brilho máximo à pintura, deixa um toque liso e protege por até 90 dias.",
+    beneficios: [
+      "🎨 <strong>Maquiador:</strong> Preenche pequenos defeitos da pintura.",
+      "✨ <strong>Renovação:</strong> Recupera pinturas queimadas ou desbotadas.",
+      "⭐ <strong>Brilho Máximo:</strong> Toque liso e brilho intenso.",
+      "🛡️ <strong>Proteção:</strong> Até 90 dias na pintura."
+    ],
+    aplicacao: "1. Agite bem e aplique uma pequena quantidade em aplicador de espuma ou microfibra.<br>2. Espalhe na pintura em movimentos circulares e uniformes.<br>3. Aguarde secar por no mínimo 5 minutos.<br>4. Remova o excesso com microfibra até o brilho desejado.<br>⚠️ <strong>Atenção:</strong> Não use em superfícies quentes ou úmidas."
+  },
+  "native": {
+    nomeCard: "Native Spray Wax Cera de Carnaúba 500ml Vonixx",
+    titulo: "Native Spray Wax Cera de Carnaúba 500ml",
+    subtitulo: "Linha Vonixx • Brazilian Carnaúba Spray Wax",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/native.webp",
+    descricao: "Cera de carnaúba em spray de alto padrão, feita com carnaúba brasileira extraída de árvores nativas do Ceará. Sem fragrância, para sentir o cheiro natural da carnaúba. Indicada principalmente para manter o brilho da pintura após as lavagens.",
+    beneficios: [
+      "⭐ <strong>Brilho Quente:</strong> Brilho intenso e de aspecto quente.",
+      "✨ <strong>Acabamento:</strong> Toque aveludado na pintura.",
+      "🌴 <strong>Carnaúba Tipo 1:</strong> Carnaúba brasileira de alta qualidade.",
+      "🌿 <strong>Sem Fragrância:</strong> Cheiro natural da carnaúba."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Após lavar o veículo, pulverize em uma área de até 60 × 60 cm.<br>3. Sem deixar secar, espalhe com uma microfibra limpa e seca.<br>4. Faça o acabamento com outra microfibra até o brilho desejado."
+  },
+  "panovidro": {
+    nomeCard: "Pano de Microfibra para Vidros Vintex 40x40cm 260gsm",
+    titulo: "Pano de Microfibra para Vidros Vintex 40x40cm 260gsm",
+    subtitulo: "Linha Vintex by Vonixx • Microfibra para Vidros",
+    status: "✔ Pronta Entrega",
+    tamanho: "40 × 40 cm • 260gsm",
+    imagem: "img/panovidro.webp",
+    descricao: "Pano de microfibra Vintex de trama fechada, 40 × 40 cm e 260gsm, indicado para a limpeza e o acabamento de vidros, espelhos e superfícies lisas.",
+    beneficios: [
+      "📏 <strong>Medida:</strong> 40 × 40 cm.",
+      "⚖️ <strong>Gramatura:</strong> 260gsm.",
+      "🪟 <strong>Para Vidros:</strong> Trama fechada para acabamento sem marcas.",
+      "♻️ <strong>Reutilizável:</strong> Pode ser lavado e usado várias vezes."
+    ],
+    aplicacao: "1. Use com o limpa vidros de sua preferência.<br>2. Limpe e faça o acabamento com o pano seco.<br>3. Lave separado de outros tecidos, sem amaciante, e deixe secar à sombra."
+  },
+  "pincelexterno": {
+    nomeCard: "Kit 5 Pincéis de Detalhamento Externo Vonixx",
+    titulo: "Kit de Pincéis para Detalhamento Automotivo Externo",
+    subtitulo: "Linha Vonixx • Kit com 5 Pincéis",
+    status: "✔ Pronta Entrega",
+    tamanho: "Kit com 5 pincéis",
+    imagem: "img/pincelexterno.webp",
+    descricao: "Kit de pincéis com cerdas sintéticas duráveis e flexíveis, para limpeza das partes externas de carros e motos e de peças em geral.",
+    beneficios: [
+      "🖌️ <strong>Cerdas PBT:</strong> Flexíveis e resistentes a produtos químicos.",
+      "🛡️ <strong>Não Risca:</strong> Seguro para as superfícies indicadas.",
+      "✋ <strong>Cabo Ergonômico:</strong> Polipropileno com furo para pendurar.",
+      "💧 <strong>Uso Seco ou Molhado:</strong> Resistente a produtos ácidos e alcalinos."
+    ],
+    aplicacao: "Indicado para rodas, escapamento, chassi, parafusos, motor, grades, cantos de faróis e vidros, soleiras, para-choques, maçanetas e corrente de moto.<br>⚠️ <strong>Atenção:</strong> Não indicado para a pintura externa."
+  },
+  "pincelinterno": {
+    nomeCard: "Kit 5 Pincéis de Detalhamento Interno Vonixx",
+    titulo: "Kit de Pincéis para Detalhamento Automotivo Interno",
+    subtitulo: "Linha Vonixx • Kit com 5 Pincéis de Cerdas Macias",
+    status: "✔ Pronta Entrega",
+    tamanho: "Kit com 5 pincéis • 18 cm",
+    imagem: "img/pincelinterno.webp",
+    descricao: "Kit de pincéis de detalhamento com cerdas sintéticas macias e flexíveis, adequadas às partes internas mais delicadas do veículo.",
+    beneficios: [
+      "🖌️ <strong>Cerdas Macias:</strong> PBT com filamento cônico.",
+      "🛡️ <strong>Não Risca:</strong> Seguro para superfícies delicadas.",
+      "✋ <strong>Cabo Ergonômico:</strong> Polipropileno com furo para pendurar.",
+      "🧪 <strong>Resistente:</strong> Suporta diversos produtos químicos."
+    ],
+    aplicacao: "Indicado para costuras de bancos de couro e tecido, volante, rádio, saídas de ar, painel, emblemas e cantos de difícil acesso.<br>🧼 <strong>Cuidados:</strong> Após lavar, deixe secar completamente e guarde em local limpo e seco."
+  },
+  "plus": {
+    nomeCard: "Carnaúba Plus Cera de Limpeza 500ml Vonixx",
+    titulo: "Carnaúba Plus Cera Limpadora e Protetora 500ml",
+    subtitulo: "Linha Vonixx • Cleaner Wax com Carnaúba Cearense",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/plus.webp",
+    descricao: "Cera limpadora e protetora para enceramento de veículos em geral, feita com cera de carnaúba cearense. Limpa, protege e dá brilho de alta profundidade. Pode ser usada em carros recém-pintados, pois não impede a evaporação dos solventes.",
+    beneficios: [
+      "🧽 <strong>2 em 1:</strong> Limpa e protege ao mesmo tempo.",
+      "⭐ <strong>Brilho Profundo:</strong> Brilho de alta profundidade.",
+      "💡 <strong>Fácil de Usar:</strong> Fácil aplicação e remoção.",
+      "🛡️ <strong>Proteção:</strong> Até 30 dias na pintura."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Aplique uma pequena quantidade na superfície limpa e seca com aplicador de espuma, em movimentos circulares.<br>3. Aguarde alguns minutos para secar.<br>4. Remova com microfibra limpa e seca até o brilho desejado."
+  },
+  "pretinho": {
+    nomeCard: "Pneu Pretinho Vintex Brilho Intenso e Duradouro",
+    titulo: "Pneu Pretinho Vintex",
+    subtitulo: "Linha Vintex by Vonixx • Finalizador para Pneus",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L • 5L",
+    imagem: "img/pretinho.webp",
+    descricao: "O Pneu Pretinho Vintex foi desenvolvido para proteger, conservar e dar brilho aos pneus em geral, com acabamento de brilho molhado. Fórmula super concentrada.",
+    beneficios: [
+      "⭐ <strong>Brilho Molhado:</strong> Brilho intenso e duradouro.",
+      "⚡ <strong>Super Concentrado:</strong> Alto rendimento.",
+      "🛡️ <strong>Proteção:</strong> Protege e conserva a borracha.",
+      "🚗 <strong>Uso Geral:</strong> Para pneus de carros, motos e caminhões."
+    ],
+    aplicacao: "1. Lave e seque bem o pneu.<br>2. Aplique com aplicador de espuma ou pincel, de forma uniforme.<br>3. Aguarde secar antes de rodar com o veículo.<br>🧪 <strong>Diluição:</strong> Siga a indicação do rótulo."
+  },
+  "prizm": {
+    nomeCard: "Prizm Restaurador de Vidros 500ml Vonixx",
+    titulo: "Prizm Restaurador de Vidros 500ml",
+    subtitulo: "Linha Vonixx • Removedor de Marcas d'Água",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/prizm.webp",
+    descricao: "O Prizm devolve a transparência aos vidros automotivos e remove marcas de água incrustada, impurezas e contaminantes que a limpeza convencional não elimina. Indicado para para-brisa, vidros laterais e traseiro. Uso exclusivamente profissional.",
+    beneficios: [
+      "💎 <strong>Transparência:</strong> Restaura a transparência do vidro.",
+      "💧 <strong>Marcas d'Água:</strong> Remove água incrustada e contaminantes.",
+      "🚗 <strong>Todos os Vidros:</strong> Para-brisa, laterais e traseiro.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Teste em uma pequena área do vidro.<br>2. Aplique uma pequena quantidade em uma microfibra.<br>3. Esfregue em vai e vem, com pressão moderada, em áreas de até 60 × 60 cm, por pelo menos 40 segundos, sem deixar secar.<br>4. Enxágue com bastante água.<br>⚠️ <strong>Atenção:</strong> Não aplique em espelhos."
+  },
+  "rejuvex": {
+    nomeCard: "Rejuvex Revitalizador de Plásticos Externos 400g Vintex",
+    titulo: "Rejuvex Revitalizador de Plásticos Externos 400g",
+    subtitulo: "Linha Vintex by Vonixx • Revitalizador em Pasta",
+    status: "✔ Pronta Entrega",
+    tamanho: "400g",
+    imagem: "img/rejuvex.webp",
+    descricao: "O Rejuvex é um revitalizador em pasta para renovar e dar brilho em plásticos e borrachas externos de automóveis em geral. Não sai com água, não contém silicone e tem excelente cobertura, o que o torna adequado também para oficinas de repintura.",
+    beneficios: [
+      "🛡️ <strong>Resistente à Água:</strong> Não sai com água.",
+      "🚫 <strong>Sem Silicone:</strong> Seguro para oficinas de repintura.",
+      "🎨 <strong>Cobertura:</strong> Excelente cobertura nos plásticos.",
+      "🚗 <strong>Plásticos Externos:</strong> Para-choques, molduras e borrachas."
+    ],
+    aplicacao: "1. Limpe e seque bem o plástico.<br>2. Aplique uma pequena quantidade com aplicador de espuma.<br>3. Espalhe de forma uniforme até a revitalização completa.<br>4. Remova o excesso com microfibra, se necessário."
+  },
+  "removex": {
+    nomeCard: "Removex Desengraxante Limpeza Pesada 1,5L Vintex",
+    titulo: "Removex Desengraxante Limpeza Pesada 1,5L",
+    subtitulo: "Linha Vintex by Vonixx • Limpador de Chassi",
+    status: "✔ Pronta Entrega",
+    tamanho: "1,5L",
+    imagem: "img/removex.webp",
+    descricao: "O Removex é um desengraxante concentrado para limpeza pesada, que remove graxa, óleo, barro e lama de chassis, caixas de roda e motores.",
+    beneficios: [
+      "⚡ <strong>Concentrado:</strong> Alto rendimento.",
+      "🧼 <strong>Limpeza Pesada:</strong> Remove graxa, óleo, barro e lama.",
+      "🚛 <strong>Uso:</strong> Chassis, caixas de roda e motores.",
+      "💪 <strong>Ação Rápida:</strong> Facilita a lavagem de sujeira impregnada."
+    ],
+    aplicacao: "1. Dilua conforme o nível de sujeira, seguindo o rótulo.<br>2. Aplique com pulverizador na superfície fria.<br>3. Aguarde agir, sem deixar secar, e esfregue se necessário.<br>4. Enxágue com bastante água."
+  },
+  "restaurax": {
+    nomeCard: "Restaurax Restaurador de Plásticos Vonixx",
+    titulo: "Restaurax Restaurador de Plásticos",
+    subtitulo: "Linha Vonixx • Renova e Restaura Plásticos",
+    status: "✔ Pronta Entrega",
+    tamanho: "240 ml • 500 ml • 1,5L",
+    imagem: "img/restaurax.webp",
+    descricao: "O Restaurax renova e restaura plásticos automotivos, como para-choques, painéis e laterais de portas. Sua fórmula com polímeros especiais protege contra a ação do tempo, dá brilho e evita a degradação precoce do material.",
+    beneficios: [
+      "🛡️ <strong>Proteção:</strong> Protege contra a ação do tempo.",
+      "✨ <strong>Renovação:</strong> Renova e dá brilho.",
+      "⏳ <strong>Conservação:</strong> Evita a degradação precoce do plástico.",
+      "💡 <strong>Prático:</strong> Fácil aplicação e não acumula poeira."
+    ],
+    aplicacao: "1. Limpe bem a superfície.<br>2. Aplique com aplicador de espuma até a restauração completa.<br>3. Para menos brilho, faça o acabamento com microfibra.<br>🔄 <strong>Reaplicação:</strong> A cada 60 dias nas áreas externas e a cada 6 meses nas internas."
+  },
+  "revelax": {
+    nomeCard: "Revelax Revelador de Hologramas 500ml Vonixx",
+    titulo: "Revelax Revelador de Hologramas 500ml",
+    subtitulo: "Linha Vonixx • Inspeção e Preparação da Pintura",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/revelax.webp",
+    descricao: "O Revelax evidencia defeitos da pintura, como hologramas e swirls escondidos por ceras, selantes e polidores. Também limpa vidros e descontamina plásticos, vidros e faróis, principalmente antes da aplicação de vitrificadores.",
+    beneficios: [
+      "🔍 <strong>Inspeção:</strong> Revela os defeitos reais da pintura.",
+      "🛡️ <strong>Seguro:</strong> Não mancha a pintura.",
+      "💎 <strong>Preparação:</strong> Descontamina antes da vitrificação.",
+      "⚡ <strong>Pronto para Uso:</strong> Não precisa diluir."
+    ],
+    aplicacao: "1. Certifique-se de que a superfície está fria.<br>2. Pulverize uma pequena quantidade em uma microfibra.<br>3. Espalhe na pintura até o produto desaparecer.<br>4. Repita se necessário."
+  },
+  "revox": {
+    nomeCard: "Revox Selante Sintético para Pneus 500ml Vonixx",
+    titulo: "Revox Selante Sintético para Pneus 500ml",
+    subtitulo: "Linha Vonixx • Proteção e Brilho para Pneus",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/revox.webp",
+    descricao: "O Revox é um selante sintético para pneus que protege, dá brilho e renova o aspecto da borracha. Promove hidrorrepelência total e, por resistir à lama e à chuva, mantém o pneu limpo por mais tempo.",
+    beneficios: [
+      "💧 <strong>Hidrorrepelência:</strong> Repele a água totalmente.",
+      "🌿 <strong>Fórmula Segura:</strong> Sem solventes e não inflamável.",
+      "🌧️ <strong>Resistente:</strong> Resiste à lama e à chuva.",
+      "⏳ <strong>Durabilidade:</strong> Até 45 dias."
+    ],
+    aplicacao: "1. Limpe bem os pneus.<br>2. Espalhe o produto de forma uniforme com espuma ou aplicador de pneus.<br>3. Para mais brilho, faça nova aplicação após 5 minutos.<br>💡 <strong>Dica:</strong> Menos produto deixa o acabamento mais fosco."
+  },
+  "sanitizante": {
+    nomeCard: "Sanitizante Finalizador 1,5L Vonixx",
+    titulo: "Sanitizante Finalizador 1,5L",
+    subtitulo: "Linha Vonixx • Finalizador para Estofados, Carpetes e Tapetes",
+    status: "✔ Pronta Entrega",
+    tamanho: "1,5L",
+    imagem: "img/sanitizante.webp",
+    descricao: "O Sanitizante Finalizador é um produto 4 em 1, aplicado por pulverização na última etapa da limpeza de estofados, carpetes e tapetes. Elimina germes e bactérias e deixa um residual bacteriostático que reduz o crescimento de micro-organismos por até três meses.",
+    beneficios: [
+      "🦠 <strong>Higienização:</strong> Elimina germes e bactérias.",
+      "⏳ <strong>Efeito Residual:</strong> Ação bacteriostática por até 3 meses.",
+      "🌸 <strong>Aroma:</strong> Deixa um cheiro agradável.",
+      "🛋️ <strong>Maciez:</strong> Deixa as fibras macias ao toque."
+    ],
+    aplicacao: "1. Depois de lavar o estofado, aplique uma névoa fina do produto diluído.<br>2. Aguarde 10 minutos.<br>3. Faça a extração ou aspiração sem enxágue, para manter o residual.<br>🧪 <strong>Diluição:</strong> 1:10."
+  },
+  "shiny": {
+    nomeCard: "Shiny Proteção e Brilho para Pneus 500ml Vonixx",
+    titulo: "Shiny Proteção e Brilho para Pneus 500ml",
+    subtitulo: "Linha Vonixx • Revitalizador de Pneus",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/shiny.webp",
+    descricao: "O Shiny mantém a aparência e o brilho dos pneus por muito mais tempo. Sua fórmula protege e revitaliza a borracha, com aplicação simples e sem esforço físico.",
+    beneficios: [
+      "⭐ <strong>Brilho Intenso:</strong> Brilho intenso e duradouro.",
+      "🛡️ <strong>Proteção:</strong> Até 60 dias.",
+      "💧 <strong>Resistente à Água:</strong> Não sai em contato com a água.",
+      "💡 <strong>Rendimento:</strong> De 15 a 20 aplicações."
+    ],
+    aplicacao: "1. Higienize bem o pneu.<br>2. Aplique com aplicador de espuma.<br>3. Continue até a revitalização completa.<br>4. Repita se necessário. Não diluir."
+  },
+  "toalha350": {
+    nomeCard: "Toalha de Microfibra Dupla Face Vonixx 50x90cm 350gsm",
+    titulo: "Toalha de Microfibra Dupla Face 50x90cm 350gsm",
+    subtitulo: "Linha Vonixx • Toalha de Microfibra",
+    status: "✔ Pronta Entrega",
+    tamanho: "50 × 90 cm • 350gsm",
+    imagem: "img/toalha350.webp",
+    descricao: "Toalha de microfibra Vonixx 50 × 90 cm com gramatura de 350gsm e dois lados: um felpudo e outro de pelo curto. Indicada para secagem, limpeza e acabamento na estética automotiva.",
+    beneficios: [
+      "📏 <strong>Medida:</strong> 50 × 90 cm.",
+      "⚖️ <strong>Gramatura:</strong> 350gsm.",
+      "🔄 <strong>Dupla Face:</strong> Lado felpudo e lado de pelo curto.",
+      "🧽 <strong>Versátil:</strong> Secagem, limpeza e acabamento."
+    ],
+    aplicacao: "1. Use o lado felpudo para secagem e o lado curto para acabamento.<br>2. Lave separada de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
+  },
+  "toalha600": {
+    nomeCard: "Toalha de Microfibra Felpuda Vonixx 50x90cm 600gsm",
+    titulo: "Toalha de Microfibra Felpuda 50x90cm 600gsm",
+    subtitulo: "Linha Vonixx • Toalha de Secagem",
+    status: "✔ Pronta Entrega",
+    tamanho: "50 × 90 cm • 600gsm",
+    imagem: "img/toalha600.webp",
+    descricao: "Toalha de microfibra felpuda Vonixx 50 × 90 cm com alta gramatura de 600gsm, indicada para secagem do veículo com alta absorção e toque macio na pintura.",
+    beneficios: [
+      "📏 <strong>Medida:</strong> 50 × 90 cm.",
+      "⚖️ <strong>Gramatura:</strong> 600gsm.",
+      "💧 <strong>Alta Absorção:</strong> Ideal para secagem.",
+      "✨ <strong>Toque Macio:</strong> Pelo longo e macio para a pintura."
+    ],
+    aplicacao: "1. Após o enxágue, apoie a toalha na pintura e puxe suavemente.<br>2. Torça quando estiver encharcada e continue.<br>3. Lave separada de outros tecidos, sem amaciante, e deixe secar à sombra."
+  },
+  "tokfinal": {
+    nomeCard: "Tok Final Cera Rápida de Carnaúba 500ml Vonixx",
+    titulo: "Carnaúba Tok Final Cera Rápida 500ml",
+    subtitulo: "Linha Vonixx • Manutenção do Polimento",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/tokfinal.webp",
+    descricao: "A Carnaúba Tok Final é uma cera rápida feita com carnaúba cearense e polímeros, para proteger e realçar o brilho da pintura. Indicada para uso após a lavagem e para manter a proteção entre os enceramentos. Pode ser aplicada em todo o veículo, inclusive vidros, para-choques e borrachas.",
+    beneficios: [
+      "🌴 <strong>Carnaúba Cearense:</strong> Proteção e brilho.",
+      "🛡️ <strong>Proteção:</strong> Até 30 dias.",
+      "✅ <strong>Sem Abrasivos:</strong> Isenta de abrasivos.",
+      "🎨 <strong>Universal:</strong> Para todas as cores, aplicação manual."
+    ],
+    aplicacao: "1. Agite bem antes de usar.<br>2. Após lavar e secar o veículo, pulverize em uma área de até 60 × 60 cm.<br>3. Faça o acabamento com microfibra até o brilho desejado.<br>4. Repita até concluir o veículo."
+  },
+  "tryon": {
+    nomeCard: "Tryon Condicionador de Plásticos 3 em 1 500ml Vonixx",
+    titulo: "Tryon Condicionador de Plásticos 3 em 1 500ml",
+    subtitulo: "Linha Vonixx • Plásticos Internos, Externos e Borrachas",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/tryon.webp",
+    descricao: "O Tryon é um condicionador 3 em 1 para restaurar plásticos internos, externos e borrachas. Com base d'água e SiO2, protege por até 12 meses em plásticos internos, 3 meses em externos e 6 meses em borrachas.",
+    beneficios: [
+      "🔄 <strong>3 em 1:</strong> Plásticos internos, externos e borrachas.",
+      "💎 <strong>SiO2:</strong> Fórmula à base d'água com SiO2.",
+      "💧 <strong>Hidrorrepelência:</strong> Renova e repele a água.",
+      "☀️ <strong>Proteção UV:</strong> Protege contra os raios UV."
+    ],
+    aplicacao: "1. Limpe e seque a superfície.<br>2. Aplique uma pequena quantidade com aplicador de espuma, sem deixar manchas.<br>3. Continue até a restauração completa.<br>💡 <strong>Dica:</strong> Em plásticos muito ressecados, faça duas aplicações."
   }
 }
