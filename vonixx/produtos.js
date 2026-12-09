@@ -662,7 +662,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     titulo: "Verniz de Motor Spray Aerossol",
     subtitulo: "Linha Vonixx • Filme de Proteção para o Cofre do Motor",
     status: "✔ Pronta Entrega",
-    tamanho: "440 ml spray",
+    tamanho: "400 ml spray",
     imagem: "img/vernizspray.webp",
     descricao: "O Verniz de Motor em spray protege, dá brilho e renova as superfícies do cofre do motor, como partes metálicas e plásticas, superfícies pintadas e mangueiras de borracha. Forma um filme levemente lubrificado, resistente a altas temperaturas, com proteção de até 6 meses.",
     beneficios: [
@@ -754,20 +754,20 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até atingir o brilho desejado.<br>4. Retire o excesso com microfibra limpa e seca. Repita se necessário."
   },
   "luvaretratil": {
-    nomeCard: "Luva de Lavagem com Cabo Retrátil Vonixx",
-    titulo: "Luva de Lavagem com Cabo Retrátil",
-    subtitulo: "Linha Vonixx • Acessório de Lavagem",
+    nomeCard: "Limpa-Vidros Retrátil Vonixx",
+    titulo: "Limpa-Vidros Retrátil",
+    subtitulo: "Linha Vonixx • Acessório para Limpeza de Vidros",
     status: "✔ Pronta Entrega",
-    tamanho: "1 unidade",
+    tamanho: "Cabo ajustável de 25 a 38 cm",
     imagem: "img/luvaretratil.webp",
-    descricao: "Luva de lavagem em microfibra tipo chenille com cabo retrátil de alumínio e empunhadura de espuma. O cabo ajustável facilita alcançar teto, capô e para-brisa de carros altos, utilitários e caminhonetes.",
+    descricao: "Acessório para limpeza de vidros com cabo retrátil e cabeça articulada com rotação de 180°, que facilita alcançar cantos e bordas do para-brisa e dos vidros do veículo.",
     beneficios: [
-      "📏 <strong>Cabo Retrátil:</strong> Ajusta o comprimento para alcançar áreas altas.",
-      "🧽 <strong>Microfibra Chenille:</strong> Segura a espuma e a sujeira durante a lavagem.",
-      "✋ <strong>Empunhadura:</strong> Cabo com espuma para mais conforto.",
-      "🚙 <strong>Ideal para:</strong> SUVs, utilitários, vans e caminhonetes."
+      "🪟 <strong>Cantos e Bordas:</strong> Facilita a limpeza de cantos e bordas.",
+      "🔄 <strong>Cabeça Articulada:</strong> Rotação de 180°.",
+      "📏 <strong>Cabo Retrátil:</strong> Compacto e ergonômico, de 25 a 38 cm.",
+      "♻️ <strong>Microfibra:</strong> Lavável e substituível."
     ],
-    aplicacao: "1. Ajuste o cabo no comprimento desejado.<br>2. Mergulhe a luva na solução de lava autos.<br>3. Lave de cima para baixo, enxaguando a luva com frequência.<br>4. Após o uso, lave a luva com água e deixe secar à sombra."
+    aplicacao: "1. Ajuste o cabo no comprimento desejado.<br>2. Posicione a microfibra sobre o vidro.<br>3. Passe por toda a superfície com movimentos uniformes.<br>4. Use a articulação para alcançar cantos e bordas.<br>5. Após o uso, lave e seque a microfibra."
   },
   "makker": {
     nomeCard: "Makker 2.0 Maquiador Automotivo 500ml Vonixx",
@@ -1264,5 +1264,69 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
       "🧽 <strong>Limpeza Leve:</strong> Remove marcas d'água leves."
     ],
     aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado e seco, pulverize em áreas de até 60 × 60 cm.<br>3. Espalhe com uma microfibra limpa e seca.<br>4. Finalize logo em seguida com outra microfibra seca."
+  },
+  "spell": {
+    nomeCard: "Spell 2.0 Selante Sem Toque 500ml Vonixx",
+    titulo: "Spell 2.0 Selante Sem Toque 500ml",
+    subtitulo: "Linha Vonixx • Touchless Sealant",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml",
+    imagem: "img/spell.webp",
+    descricao: "O Spell 2.0 é um selante sem toque, aplicado com o veículo ainda molhado e ativado pelo jato de alta pressão. Forma um filme de alto brilho com hidrorrepelência imediata e proteção UVA e UVB, atuando em pintura, plásticos, vidros e rodas.",
+    beneficios: [
+      "💧 <strong>Hidrorrepelência:</strong> Efeito imediato.",
+      "⭐ <strong>Alto Brilho:</strong> Filme de alto brilho.",
+      "☀️ <strong>Proteção UV:</strong> Protege contra UVA e UVB.",
+      "⏳ <strong>Durabilidade:</strong> Até 30 dias em pintura, plásticos, vidros e rodas."
+    ],
+    aplicacao: "1. Após a lavagem, mantenha o veículo molhado.<br>2. Pulverize uniformemente em até 1/4 do veículo.<br>3. Ative com jato de alta pressão.<br>4. Repita até concluir e seque completamente.<br>⚠️ <strong>Importante:</strong> Não aplicar em superfícies secas."
+  },
+  "vmol": {
+    nomeCard: "V-Mol Lava Autos Desincrustante Vonixx",
+    titulo: "V-Mol Lava Autos Desincrustante",
+    subtitulo: "Linha Vonixx • Shampoo para Limpeza Pesada",
+    status: "✔ Pronta Entrega",
+    tamanho: "500 ml • 1,5L • 5L",
+    imagem: "img/vmol.webp",
+    descricao: "O V-Mol é um lava autos desincrustante, biodegradável e superconcentrado, com pH levemente básico. Remove sujeiras difíceis, como barro e óleo, com limpeza profunda sem agredir a superfície.",
+    beneficios: [
+      "🧼 <strong>Limpeza Pesada:</strong> Remove barro, óleo e sujeiras difíceis.",
+      "🌿 <strong>Biodegradável:</strong> Fórmula superconcentrada.",
+      "⚖️ <strong>pH Levemente Básico:</strong> Limpeza profunda.",
+      "🛡️ <strong>Seguro:</strong> Não agride a superfície."
+    ],
+    aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Aplique sobre o veículo e lave com luva ou esponja.<br>3. Enxágue completamente com água.<br>4. Seque todo o veículo para evitar manchas.<br>🧪 <strong>Diluição:</strong> Leve/manutenção 1:100 | Média 1:50 | Pesada 1:10."
+  },
+  "aplicadormicrofibra": {
+    nomeCard: "Aplicador de Microfibra com Encaixe de Mão Vonixx",
+    titulo: "Aplicador de Microfibra com Encaixe de Mão",
+    subtitulo: "Linha Vonixx • Perfeito para Aplicação de Ceras",
+    status: "✔ Pronta Entrega",
+    tamanho: "1 unidade",
+    imagem: "img/aplicadormicrofibra.webp",
+    descricao: "Aplicador de microfibra macia com bolso para encaixar a mão, que oferece firmeza e controle na aplicação de ceras e selantes na pintura automotiva.",
+    beneficios: [
+      "🧽 <strong>Microfibra Macia:</strong> Alta qualidade, não risca a pintura.",
+      "🎯 <strong>Aplicação Uniforme:</strong> Espalha o produto por igual.",
+      "✋ <strong>Encaixe de Mão:</strong> Mais firmeza e controle.",
+      "♻️ <strong>Reutilizável:</strong> Lavável e reutilizável."
+    ],
+    aplicacao: "1. Encaixe a mão no bolso do aplicador.<br>2. Coloque uma pequena quantidade do produto.<br>3. Espalhe suavemente sobre a superfície.<br>4. Após o uso, lave e deixe secar à sombra."
+  },
+  "quant": {
+    nomeCard: "Quant PEAD Pulverizador de Diluição 500ml Vonixx",
+    titulo: "Quant PEAD Pulverizador de Diluição 500ml",
+    subtitulo: "Linha Vonixx • Pulverizador Graduado",
+    status: "Sem estoque",
+    tamanho: "500 ml",
+    imagem: "img/quant.webp",
+    descricao: "Pulverizador de diluição em PEAD, resistente a ácidos e alcalinos, para preparar diluições precisas de shampoos, desengraxantes, APCs e ceras líquidas, com aplicação uniforme e controlada.",
+    beneficios: [
+      "📏 <strong>Precisão:</strong> Facilita diluições precisas.",
+      "💰 <strong>Economia:</strong> Evita desperdício de produto.",
+      "🧪 <strong>Resistente:</strong> Suporta ácidos e alcalinos (pH 2 a 11).",
+      "🎯 <strong>Controle:</strong> Aplicação uniforme e controlada."
+    ],
+    aplicacao: "1. Adicione a quantidade desejada de água.<br>2. Complete com o produto concentrado.<br>3. Agite para homogeneizar a solução.<br>4. Identifique o produto e a diluição no rótulo."
   }
 }
