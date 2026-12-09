@@ -45,6 +45,7 @@ const produtos = {
   },
 
   "radnaqep80": {
+    nomeCard: "Óleo Radnaq SAE EP 80 1 litro",
     titulo: "Óleo para Câmbios Radnaq EP 80 1 litro",
     subtitulo: "Linha Radnaq • Óleo para Câmbios",
     status: "pronta entrega",
@@ -105,6 +106,7 @@ const produtos = {
   },
 
   "radnaq140": {
+    nomeCard: "Óleo para Câmbios Radnaq SAE EP 140 1 litro",
     titulo: "Óleo para Câmbios Radnaq 140 1 litro",
     subtitulo: "Linha Radnaq • Óleo para Câmbios",
     status: "pronta entrega",

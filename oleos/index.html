@@ -6,13 +6,14 @@
   <title>Óleos & Fluidos | Ronay Auto Peças</title>
   <style>
     :root {
-      --primary: #0a3871;
-      --accent: #f59e0b;
-      --bg: #f4f6f8;
-      --card-bg: #ffffff;
-      --text-main: #1f2937;
-      --text-muted: #6b7280;
-      --border-color: #e5e7eb;
+      --primary: #fbbf24;
+      --accent: #fbbf24;
+      --bg: #070a12;
+      --card-bg: #0f172a;
+      --card-hover: #141e33;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: rgba(255, 255, 255, 0.08);
       --whatsapp: #25d366;
       --whatsapp-hover: #1eb954;
     }
@@ -28,6 +29,7 @@
       background-color: var(--bg);
       color: var(--text-main);
       padding-bottom: 3rem;
+      min-height: 100vh;
     }
 
     .container {
@@ -38,14 +40,75 @@
       padding: 0 1rem;
     }
 
+    .btn-voltar-central {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      background-color: #0b1120;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 9px 16px;
+      border-radius: 8px;
+      border: 1px solid #1e293b;
+      margin-bottom: 20px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-voltar-central:hover {
+      background-color: #131d31;
+      border-color: var(--accent);
+    }
+
+    .catalog-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
     .section-title {
       font-size: 1.35rem;
       font-weight: 800;
-      color: var(--primary);
-      margin-bottom: 1.25rem;
+      color: #ffffff;
       display: flex;
       align-items: center;
       gap: 8px;
+    }
+
+    .search-box {
+      width: 100%;
+      max-width: 340px;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      background: var(--card-bg);
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .search-box::placeholder {
+      color: #64748b;
+    }
+
+    .search-box:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.18);
+    }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--text-muted);
+      background: var(--card-bg);
+      border: 1px dashed var(--border-color);
+      border-radius: 12px;
     }
 
     .catalog-grid {
@@ -57,17 +120,19 @@
     .product-card {
       background: var(--card-bg);
       border: 1px solid var(--border-color);
-      border-radius: 8px;
+      border-radius: 12px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: box-shadow 0.2s ease, transform 0.2s ease;
+      transition: box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
       position: relative;
     }
 
     .product-card:hover {
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+      background: var(--card-hover);
+      border-color: rgba(251, 191, 36, 0.35);
+      box-shadow: 0 12px 28px rgba(217, 119, 6, 0.16);
       transform: translateY(-2px);
     }
 
@@ -87,7 +152,7 @@
       align-items: center;
       justify-content: center;
       padding: 0.8rem;
-      border-bottom: 1px solid #f3f4f6;
+      border-bottom: 1px solid var(--border-color);
     }
 
     .image-box img {
@@ -113,7 +178,7 @@
       font-size: 0.88rem;
       font-weight: 600;
       line-height: 1.35;
-      color: #2b3445;
+      color: #f1f5f9;
       margin-bottom: 0.6rem;
       display: -webkit-box;
       -webkit-line-clamp: 3;
@@ -128,12 +193,19 @@
       gap: 4px;
       font-size: 0.75rem;
       font-weight: 600;
-      color: #16a34a;
-      background: #f0fdf4;
+      color: #4ade80;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.28);
       padding: 0.2rem 0.5rem;
       border-radius: 4px;
       align-self: flex-start;
       margin-bottom: 0.75rem;
+    }
+
+    .badge-status.sem-estoque {
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.14);
+      border-color: rgba(239, 68, 68, 0.28);
     }
 
     .btn-zap {
@@ -174,177 +246,21 @@
 <body>
 
   <div class="container">
-
-    <!-- Botão de retorno à tela central -->
-    <a href="../index.html" style="
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-      background-color: #0b1120;
-      color: #f59e0b;
-      font-weight: 600;
-      font-size: 14px;
-      padding: 9px 16px;
-      border-radius: 8px;
-      border: 1px solid #1e293b;
-      margin-bottom: 20px;
-      transition: all 0.2s ease;
-    " onmouseover="this.style.backgroundColor='#131d31'; this.style.borderColor='#f59e0b';" onmouseout="this.style.backgroundColor='#0b1120'; this.style.borderColor='#1e293b';">
+    <a href="../index.html" class="btn-voltar-central">
       &larr; Voltar para a Central de Catálogos
     </a>
 
-    <h2 class="section-title">Catálogo de Óleos & Fluidos</h2>
-
-    <div class="catalog-grid">
-
-      <!-- PRODUTO 1: Radnaq 75w80 para câmbios  -->
-      <div class="product-card">
-        <a href="produto.html?id=radnaq75w80" target="_blank" class="product-link">
-          <div class="image-box">
-            <img src="img/radnaq75w80.png" alt="Óleo para Câmbios Radnaq 75W80 1 litro">
-          </div>
-          <div class="card-body">
-            <div class="product-title">Óleo para Câmbios Radnaq 75W80 1 litro</div>
-            <span class="badge-status">✔ Pronta Entrega</span>
-          </div>
-        </a>
-        <div style="padding: 0 0.85rem 0.85rem;">
-          <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%2075W80" target="_blank" class="btn-zap">
-            Cotar no WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <!-- PRODUTO 2: Radnaq 75w85 para câmbio  -->
-      <div class="product-card">
-        <a href="produto.html?id=radnaq75w85" target="_blank" class="product-link">
-          <div class="image-box">
-            <img src="img/radnaq75w85.png" alt="Óleo para Câmbios Radnaq 75W85 1 litro">
-          </div>
-          <div class="card-body">
-            <div class="product-title">Óleo para Câmbios Radnaq 75W85 1 litro</div>
-            <span class="badge-status">✔ Pronta Entrega</span>
-          </div>
-        </a>
-        <div style="padding: 0 0.85rem 0.85rem;">
-          <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%2075W85" target="_blank" class="btn-zap">
-            Cotar no WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <!-- PRODUTO 3: Radnaq 75w90 para câmbio  -->
-      <div class="product-card">
-        <a href="produto.html?id=radnaq75w90" target="_blank" class="product-link">
-          <div class="image-box">
-            <img src="img/radnaq75w90.png" alt="Óleo para Câmbios Radnaq 75W90 1 litro">
-          </div>
-          <div class="card-body">
-            <div class="product-title">Óleo para Câmbios Radnaq 75W90 1 litro</div>
-            <span class="badge-status">✔ Pronta Entrega</span>
-          </div>
-        </a>
-        <div style="padding: 0 0.85rem 0.85rem;">
-          <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%2075W90" target="_blank" class="btn-zap">
-            Cotar no WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <!-- PRODUTO 4: Radnaq SAE Ep 80 1 litro-->
-      <div class="product-card">
-        <a href="produto.html?id=radnaqep80" target="_blank" class="product-link">
-          <div class="image-box">
-            <img src="img/radnaqep80.png" alt="Óleo Radnaq SAE EP 80 1 litro">
-          </div>
-          <div class="card-body">
-            <div class="product-title">Óleo Radnaq SAE EP 80 1 litro</div>
-            <span class="badge-status">✔ Pronta Entrega</span>
-          </div>
-        </a>
-        <div style="padding: 0 0.85rem 0.85rem;">
-          <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%20SAE%20EP%2080" target="_blank" class="btn-zap">
-            Cotar no WhatsApp
-          </a>
-        </div>
-        </div>
-
-        <!-- PRODUTO 5: Radnaq óleo para câmbio 556 500ml -->
-        <div class="product-card">
-          <a href="produto.html?id=radnaq556" target="_blank" class="product-link">
-            <div class="image-box">
-              <img src="img/radnaq556.png" alt="Óleo para Câmbios Radnaq 556 500ml">
-            </div>
-            <div class="card-body">
-              <div class="product-title">Óleo para Câmbios Radnaq 556 500ml</div>
-              <span class="badge-status">✔ Pronta Entrega</span>
-            </div>
-          </a>
-          <div style="padding: 0 0.85rem 0.85rem;">
-            <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%20556" target="_blank" class="btn-zap">
-              Cotar no WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <!-- PRODUTO 6: Radnaq óleo para câmbio EP 90 1 litro -->
-        <div class="product-card">
-          <a href="produto.html?id=radnaqep90" target="_blank" class="product-link">
-            <div class="image-box">
-              <img src="img/radnaqep90.png" alt="Óleo para Câmbios Radnaq EP 90 1 litro">
-            </div>
-            <div class="card-body">
-              <div class="product-title">Óleo para Câmbios Radnaq EP 90 1 litro</div>
-              <span class="badge-status">✔ Pronta Entrega</span>
-            </div>
-          </a>
-          <div style="padding: 0 0.85rem 0.85rem;">
-            <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%20EP%2090" target="_blank" class="btn-zap">
-              Cotar no WhatsApp
-            </a>
-          </div>
-        </div>
-
-        <!-- PRODUTO 7: Radnaq óleo para câmbio 85w140 1 litro -->
-        <div class="product-card">
-          <a href="produto.html?id=radnaq85w140" target="_blank" class="product-link">
-            <div class="image-box">
-              <img src="img/radnaq85w140.png" alt="Óleo para Câmbios Radnaq 85W140 1 litro">
-            </div>
-            <div class="card-body">
-              <div class="product-title">Óleo para Câmbios Radnaq 85W140 1 litro</div>
-              <span class="badge-status">✔ Pronta Entrega</span>
-            </div>
-          </a>
-          <div style="padding: 0 0.85rem 0.85rem;">
-            <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%2085W140" target="_blank" class="btn-zap">
-              Cotar no WhatsApp
-            </a>
-          </div>
-         </div>
-
-         <!-- PRODUTO 8: Radnaq óleo para câmbio SAE ep 140 1 litro -->
-        <div class="product-card">
-          <a href="produto.html?id=radnaq140" target="_blank" class="product-link">
-            <div class="image-box">
-              <img src="img/radnaq140.png" alt="Óleo para Câmbios Radnaq SAE EP 140 1 litro">
-            </div>
-            <div class="card-body">
-              <div class="product-title">Óleo para Câmbios Radnaq SAE EP 140 1 litro</div>
-              <span class="badge-status">✔ Pronta Entrega</span>
-            </div>
-          </a>
-          <div style="padding: 0 0.85rem 0.85rem;">
-            <a href="https://wa.me/5511985823312?text=Olá!%20Gostaria%20de%20cotar%20o%20Óleo%20Radnaq%20SAE%20EP%20140" target="_blank" class="btn-zap">
-              Cotar no WhatsApp
-            </a>
-          </div>
-
-
+    <div class="catalog-header">
+      <h2 class="section-title">Catálogo de Óleos & Fluidos</h2>
+      <input type="search" id="busca-produto" class="search-box" placeholder="Buscar óleo ou viscosidade..." aria-label="Buscar óleo ou viscosidade">
     </div>
+
+    <div id="grade" class="catalog-grid"></div>
+    <p id="busca-vazia" class="empty-msg">Nenhum produto encontrado para essa busca.</p>
   </div>
 
-  <script src="../particulas.js" data-cores="#1d4ed8,#dc2626,#eab308"></script>
+  <script src="produtos.js"></script>
+  <script src="../grade.js"></script>
+  <script src="../particulas.js" data-cores="#fbbf24,#d97706,#94a3b8"></script>
 </body>
 </html>
