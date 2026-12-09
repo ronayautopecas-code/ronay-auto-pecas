@@ -1,5 +1,6 @@
 const produtos = {
   "v-light": {
+    nomeCard: "Restaurador de farol V-light 20ml",
     titulo: "V-Light Coating Cerâmico para Faróis",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Alta Performance",
     tamanho: "Frasco 20ml",
@@ -15,6 +16,7 @@ const produtos = {
   },
 
   "v-plastic": {
+    nomeCard: "Vitrificador de Plásticos V-Plastic 20ml Vonixx",
     titulo: "V-Plastic Coating Cerâmico para Plásticos",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Plásticos Porosos",
     tamanho: "Frasco 20ml",
@@ -30,6 +32,7 @@ const produtos = {
   },
 
 "v-paint": {
+    nomeCard: "Vitrificador de Pintura V-Paint 20ml Vonixx",
     titulo: "V-Paint Coating Cerâmico para Pintura",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Pintura Automotiva",
     tamanho: "Frasco 20ml",
@@ -76,6 +79,7 @@ const produtos = {
     aplicacao: "1. Dilua o produto na proporção 1:10.<br>2. Aplique com pulverizador resistente a ácidos.<br>3. Aguarde de 1 a 2 minutos.<br>4. Enxágue completamente com jato d’água.<br>⚠️ <strong>Atenção:</strong> Não deixe o produto secar na superfície."
   },
   "aromatizante": {
+    nomeCard: "Aromatizantes Vintex 1,5L",
     titulo: "Aromatizante Vintex 1,5L",
     subtitulo: "Aromatizante Automotivo de Longa Duração",
     status: "✔ Pronta Entrega",
@@ -91,6 +95,7 @@ const produtos = {
     aplicacao: "1. Pulverize no interior do veículo ou ambiente.<br>2. Mantenha portas e vidros fechados.<br>3. Deixe agir por no mínimo 10 minutos."
   },
   "bactran": {
+    nomeCard: "Limpador Bactericida Bactran 1,5L Vonixx Concentrado",
     titulo: "Bactran Limpador Bactericida 1,5L",
     subtitulo: "Limpador Bactericida Concentrado para Superfícies",
     status: "✔ Pronta Entrega",
@@ -106,6 +111,7 @@ const produtos = {
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Pulverize a 20–30 cm, sem encharcar.<br>3. Aguarde 5 minutos e esfregue com escova macia.<br>4. Faça a extração e depois extraia com enxágue."
 },
 "extractus": {
+    nomeCard: "Limpador Super Concentrado Linha Vsc Extractus 1,5L",
     titulo: "Extractus Limpador Super Concentrado 1,5L",
     subtitulo: "Limpador Super Concentrado para Limpeza Pesada",
     status: "✔ Pronta Entrega",
@@ -126,8 +132,8 @@ const produtos = {
     status: "✔ Pronta Entrega",
     tamanho: "500 ml",
     imagem: "img/blendallinone.png",
-    descricao: "O Blend All In One é um limpador multiuso, desenvolvido para limpar diversas superfícies em ambientes domésticos e comerciais. Sua fórmula versátil proporciona uma limpeza eficaz e segura.",
-    bbeneficios: [
+    descricao: "O Blend All In One é um produto desenvolvido para polimento, brilho e proteção em uma única etapa.",
+    beneficios: [
       "⚡ <strong>Correção Eficaz:</strong> Elimina riscos e swirls médios a severos.",
       "✨ <strong>Acabamento Superior:</strong> Proporciona brilho e ótimo acabamento.",
       "💎 <strong>Tecnologia Híbrida:</strong> Proteção com carnaúba e SiO2.",
@@ -136,6 +142,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique de 4 a 5 gotas na boina.<br>3. Trabalhe em áreas de até 60 × 60 cm.<br>4. Remova com uma microfibra macia."
   }, 
   "blendblack": {
+    nomeCard: "Blend Spray Black Edition cera híbrida com SiO2 e carnaúba",
     titulo: "Blend Spray Black Edition 500 ml",
     subtitulo: "Cera Híbrida para Proteção e Brilho",
     status: "✔ Pronta Entrega",
@@ -151,7 +158,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado, pulverize na pintura.<br>3. Trabalhe em áreas de até 60 × 60 cm.<br>4. Sem deixar secar, finalize com microfibra seca."
   },
   "blendwax": {
-    titulo: "Blend Spray Wax cera híbrida com sio2 e canaúba",
+    titulo: "Blend Spray Wax cera híbrida com SiO2 e carnaúba",
     subtitulo: "Cera Híbrida para Proteção e Brilho",
     status: "✔ Pronta Entrega",
     tamanho: "500 ml",
@@ -196,13 +203,14 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique com espuma ou microfibra.<br>3. Espalhe em movimentos circulares.<br>4. Aguarde de 5 a 30 minutos e remova."
   },
   "cheirinhos": {
-    titulo: "Cheirinhos Da Vonixx 5 aroma",
+    nomeCard: "Cheirinhos Da Vonixx 5 cheiros",
+    titulo: "Cheirinhos Da Vonixx 5 aromas",
     subtitulo: "Cheiros para Ambientes",
     status: "✔ Pronta Entrega",
-    tamanho: "Bandeira com 5 cheiros",
+    tamanho: "Cartela com 5 cheiros",
     imagem: "img/cheirinhos.png",
-    descricao: "Os Cheirinhos Da Vonixx com as fragrâncias (apple and cinnaman, cold black, fine leather, hot coffee e new car) ideais para aromatizar seu carro.",
-    bbeneficios: [
+    descricao: "Os Cheirinhos Da Vonixx com as fragrâncias (apple and cinnamon, cold black, fine leather, hot coffee e new car) ideais para aromatizar seu carro.",
+    beneficios: [
       "🌸 <strong>Aromatização Eficaz:</strong> Perfuma o interior do veículo.",
       "⭐ <strong>Fixação Prolongada:</strong> Fragrância agradável e duradoura.",
       "⏳ <strong>Ação Contínua:</strong> Liberação gradual do aroma.",
@@ -287,7 +295,7 @@ const produtos = {
   },
   "glazyantifog": {
     titulo: "Glazy anti fog limpa vidros 500ml",
-    subtitulo: "Limpador anti-nevasca para Vidros",
+    subtitulo: "Limpador antiembaçante para Vidros",
     status: "✔ Pronta Entrega",
     tamanho: "500 ml",
     imagem: "img/glazyantifog.png",
@@ -311,7 +319,7 @@ const produtos = {
     ],
     imagem: "img/glazy.png",
     descricao: "O Glazy limpa vidros redutor de riscos é um produto especializado para limpar vidros, reduzindo a incidência de riscos e proporcionando uma superfície clara e protegida.",
-    bbeneficios: [
+    beneficios: [
       "⭐ <strong>Ação Completa:</strong> Limpa, protege e condiciona.",
       "🛡️ <strong>Proteção Superficial:</strong> Atua como redutor de riscos.",
       "✨ <strong>Acabamento Perfeito:</strong> Proporciona toque liso.",
@@ -320,6 +328,7 @@ const produtos = {
     aplicacao: "1. Pulverize uma pequena quantidade no vidro.<br>2. Espalhe rapidamente com uma microfibra.<br>3. Vire a microfibra e faça o acabamento.<br>4. Se necessário, repita a operação."
   },
   "hidracouro": {
+    nomeCard: "Hidracouro Condicionador para couro",
     titulo: "Hidracouro Condicionador de Couro 500ml",
     subtitulo: "Condicionador para Couro Automotivo",
     status: "✔ Pronta Entrega",
@@ -365,8 +374,9 @@ const produtos = {
     aplicacao: "1. Aplique pouco produto na pintura limpa e seca.<br>2. Espalhe com o aplicador em movimentos uniformes.<br>3. Aguarde de 5 a 10 minutos.<br>4. Remova com uma microfibra até obter brilho."
   },
 "darker": {
+    nomeCard: "Darker pretinho e renovador de Pneus",
     titulo: "Darker pretinho e renovador de pneus e borrachas",
-    subtitulo: "pretinho e renovador de pneus e borrachas",
+    subtitulo: "Pretinho e renovador de pneus e borrachas",
     status: "✔ Pronta Entrega",
     tamanho: "1,5L",
     imagem: "img/darker.png",
@@ -394,8 +404,9 @@ const produtos = {
     aplicacao: "1. Com o pneu seco, pulverize o produto.<br>2. Aguarde de 30 a 60 segundos.<br>3. Esfregue completamente com uma escova.<br>4. Enxágue com um jato d'água."
   },
 "hydrox": {
+    nomeCard: "Hydrox Fast Coating cerâmico hidrorreativo",
     titulo: "Hydrox Coating Hidrorreativo 500ml",
-    subtitulo: "Limpador Alcalino para Superfícies Pesadas",
+    subtitulo: "Selante Hidrorreativo Cerâmico",
     status: "✔ Pronta Entrega",
     tamanho: "500 ml",
     imagem: "img/hydrox.png",
@@ -423,13 +434,13 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Faça uma pré-lavagem para remover o excesso de sujeira.<br>2. Agite lentamente e dilua o produto.<br>3. Lave com luva de microfibra, sem deixar secar.<br>4. Enxágue completamente e seque o veículo.<br>🧪 <strong>Diluição:</strong> Canhão de espuma: 50 a 150 ml por litro de água | Balde: de 1:20 até 1:100."
 },
 "impact": {
-    titulo: "Impact Coating Cerâmico 20ml",
-    subtitulo: "Linha Vonixx Premium • Vitrificador de Pintura Automotiva",
+    nomeCard: "Impact Desengraxante para limpeza pesada",
+    titulo: "Impact Desengraxante para Limpeza Pesada",
+    subtitulo: "Limpador Desengraxante Concentrado",
     status: "✔ Pronta Entrega",
-    tamanho: "Frasco 20ml",
+    tamanho: "Consultar embalagem",
     imagem: "img/impact.png",
-    descricao: "O Impact Coating Cerâmico é um produto de alta performance, desenvolvido para proteger a pintura automotiva contra os efeitos do tempo, como sol, chuva e poluição. Ele forma uma camada protetora resistente, com efeito hidrofóbico e durabilidade de até 2 anos. Indicado para todos os tipos de pintura automotiva, o Impact proporciona brilho intenso e facilita a limpeza da superfície.",
-    descricao: "O Impact Coating Cerâmico é um produto de alta performance, desenvolvido para proteger a pintura automotiva...",
+    descricao: "Desengraxante concentrado e não corrosivo para limpeza pesada, indicado para remoção de gordura, insetos, encardidos, ceras e selantes.",
     beneficios: [
       "⚡ <strong>Ultra Concentrado:</strong> Ultra concentrado e não corrosivo.",
       "🫧 <strong>Limpeza Profunda:</strong> Remove gordura, insetos e encardidos.",

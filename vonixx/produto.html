@@ -6,22 +6,24 @@
   <title id="page-title">Produto | Ronay Auto Peças</title>
   <style>
     :root {
-      --primary: #0a3871;
-      --accent: #fbc02d;
-      --bg: #f4f6f9;
-      --card-bg: #ffffff;
-      --text: #212529;
-      --text-muted: #6c757d;
-      --border: #e2e8f0;
+      --primary: #38bdf8;
+      --accent: #38bdf8;
+      --bg: #070a12;
+      --card-bg: #0f172a;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.08);
       --whatsapp: #25d366;
+      --whatsapp-hover: #1eb954;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body { background-color: var(--bg); color: var(--text); }
+    body { background-color: var(--bg); color: var(--text); min-height: 100vh; }
 
     header {
-      background-color: var(--primary);
-      padding: 0.8rem 2rem;
+      background-color: #0b1120;
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -30,104 +32,139 @@
       z-index: 100;
     }
 
-    .brand-container { text-decoration: none; color: #fff; font-weight: 800; font-size: 1.2rem; }
-    .btn-voltar { color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
-    .btn-voltar:hover { color: var(--accent); }
+    .brand-container { text-decoration: none; color: #ffffff; font-weight: 800; font-size: 1.1rem; letter-spacing: 0.5px; }
+    .btn-voltar { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; transition: opacity 0.2s; }
+    .btn-voltar:hover { opacity: 0.85; }
 
     .container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
 
     .product-detail-card {
       background: var(--card-bg);
-      border-radius: 8px;
+      border-radius: 14px;
       border: 1px solid var(--border);
       padding: 2rem;
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 2.5rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     @media (max-width: 768px) {
-      .product-detail-card { grid-template-columns: 1fr; }
+      .product-detail-card { grid-template-columns: 1fr; padding: 1.25rem; }
+      header { padding: 0.85rem 1rem; }
     }
 
     .gallery-container {
       display: flex;
       align-items: center;
       justify-content: center;
-      background-color: #fafafa;
+      background-color: #05080f;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.5rem;
+      border-radius: 10px;
+      padding: 0;
+      overflow: hidden;
     }
 
-    .main-img { max-width: 100%; max-height: 380px; object-fit: contain; }
+    .main-img { width: 100%; max-height: 420px; object-fit: contain; display: block; }
     .product-info { display: flex; flex-direction: column; }
 
     .badge-status {
       display: inline-block;
-      background: #ebfbee;
-      color: #2b8a3e;
+      background: rgba(34, 197, 94, 0.14);
+      color: #4ade80;
+      border: 1px solid rgba(34, 197, 94, 0.3);
       font-size: 0.8rem;
       font-weight: bold;
-      padding: 0.3rem 0.6rem;
-      border-radius: 4px;
-      margin-bottom: 0.8rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      margin-bottom: 0.9rem;
       align-self: flex-start;
     }
 
-    .title { font-size: 1.6rem; font-weight: 800; color: var(--primary); margin-bottom: 0.5rem; line-height: 1.2; }
+    .badge-status.sem-estoque {
+      background: rgba(239, 68, 68, 0.14);
+      color: #fca5a5;
+      border-color: rgba(239, 68, 68, 0.35);
+    }
+
+    .title { font-size: 1.6rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem; line-height: 1.25; }
     .subtitle { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem; }
 
     .size-section { margin-bottom: 1.5rem; }
-    .size-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .size-title { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.5rem; color: #e2e8f0; }
     .size-badge {
       display: inline-block;
-      border: 2px solid var(--primary);
-      color: var(--primary);
+      margin: 0 8px 8px 0;
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
       padding: 0.4rem 0.9rem;
       border-radius: 6px;
       font-weight: bold;
       font-size: 0.85rem;
-      background: #f0f4f8;
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .size-badge.sem-estoque {
+      border-color: #ef4444;
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.14);
+      text-decoration: line-through;
     }
 
     .btn-zap-large {
       background-color: var(--whatsapp);
-      color: #fff;
+      color: #ffffff;
       text-decoration: none;
       text-align: center;
-      padding: 0.9rem 1.5rem;
-      border-radius: 6px;
+      padding: 0.95rem 1.5rem;
+      border-radius: 8px;
       font-weight: bold;
       font-size: 1.05rem;
       display: block;
-      margin: 1.5rem 0;
-      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
-      transition: opacity 0.2s;
+      margin: 1.5rem 0 0;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+      transition: background-color 0.2s, transform 0.2s;
     }
-    .btn-zap-large:hover { opacity: 0.9; }
+    .btn-zap-large:hover { background-color: var(--whatsapp-hover); transform: translateY(-1px); }
 
     .description-container {
       background: var(--card-bg);
-      border-radius: 8px;
+      border-radius: 14px;
       border: 1px solid var(--border);
       padding: 2rem;
       margin-top: 2rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     .section-heading {
-      font-size: 1.2rem;
-      color: var(--primary);
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 0.5rem;
+      font-size: 1.15rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.55rem;
       margin-bottom: 1rem;
     }
 
-    .desc-text { font-size: 0.95rem; line-height: 1.7; color: #495057; margin-bottom: 1.5rem; }
+    .desc-text { font-size: 0.95rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.5rem; }
+    .desc-text:last-child { margin-bottom: 0; }
     .benefits-list { list-style: none; margin-bottom: 1.5rem; }
-    .benefits-list li { padding: 0.4rem 0; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; }
+    .benefits-list li { padding: 0.45rem 0; font-size: 0.95rem; color: #e2e8f0; display: flex; align-items: flex-start; gap: 8px; }
+    .benefits-list strong { color: #ffffff; }
+
+    .not-found {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .not-found a {
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
@@ -150,10 +187,10 @@
 
         <div class="size-section">
           <div class="size-title">Tamanho Disponível:</div>
-          <span id="prod-size" class="size-badge"></span>
+          <div id="prod-size"></div>
         </div>
 
-        <a id="prod-zap" href="#" target="_blank" class="btn-zap-large">
+        <a id="prod-zap" href="#" target="_blank" rel="noopener noreferrer" class="btn-zap-large">
           Cotar no WhatsApp
         </a>
       </div>
@@ -180,32 +217,32 @@
     if (item) {
       document.title = item.titulo + " | Ronay Auto Peças";
 
-   const badge = document.querySelector('.badge-status');
-
+      const badge = document.querySelector('.badge-status');
       if (item.status === "Sem estoque") {
         badge.innerText = "✖ Fora de Estoque";
-        badge.style.backgroundColor = "#ffebee";
-        badge.style.color = "#c62828";
+        badge.classList.add('sem-estoque');
       } else {
         badge.innerText = "✔ Em Estoque / Pronta Entrega";
-        badge.style.backgroundColor = "#ebfbee";
-        badge.style.color = "#2b8a3e";
+        badge.classList.remove('sem-estoque');
       }
+
       document.getElementById('prod-img').src = item.imagem;
       document.getElementById('prod-img').alt = item.titulo;
       document.getElementById('prod-title').innerText = item.titulo;
       document.getElementById('prod-subtitle').innerText = item.subtitulo;
+
       const boxSize = document.getElementById('prod-size');
-   if (Array.isArray(item.tamanho)) {
-     boxSize.innerHTML = item.tamanho.map(t => {
-       if (!t.estoque) {
-         return '<span style="display:inline-block; margin-right:8px; padding:4px 10px; border-radius:6px; border:1.5px solid #ef4444; color:#dc2626; background:#fee2e2; text-decoration:line-through; font-size:0.85rem; font-weight:bold;">' + t.nome + ' (Sem estoque)</span>';
-       }
-       return '<span style="display:inline-block; margin-right:8px; padding:4px 10px; border-radius:6px; border:2px solid #0a3871; color:#0a3871; background:#f0f4f8; font-size:0.85rem; font-weight:bold;">' + t.nome + '</span>';
-     }).join('');
-   } else {
-     boxSize.innerText = item.tamanho || '';
-   }
+      if (Array.isArray(item.tamanho)) {
+        boxSize.innerHTML = item.tamanho.map(t => {
+          if (!t.estoque) {
+            return '<span class="size-badge sem-estoque">' + t.nome + ' (Sem estoque)</span>';
+          }
+          return '<span class="size-badge">' + t.nome + '</span>';
+        }).join('');
+      } else {
+        boxSize.innerHTML = '<span class="size-badge">' + (item.tamanho || '') + '</span>';
+      }
+
       document.getElementById('prod-desc').innerText = item.descricao;
       document.getElementById('prod-apply').innerHTML = item.aplicacao;
 
@@ -214,13 +251,16 @@
 
       const lista = document.getElementById('prod-benefits');
       lista.innerHTML = "";
-      item.beneficios.forEach(b => {
-        const li = document.createElement('li');
-        li.innerHTML = b;
-        lista.appendChild(li);
-      });
+      if (item.beneficios && Array.isArray(item.beneficios)) {
+        item.beneficios.forEach(b => {
+          const li = document.createElement('li');
+          li.innerHTML = b;
+          lista.appendChild(li);
+        });
+      }
+    } else {
+      document.querySelector('.container').innerHTML = '<div class="not-found">Produto não encontrado. <a href="index.html">Voltar ao catálogo</a></div>';
     }
   </script>
 </body>
 </html>
-
