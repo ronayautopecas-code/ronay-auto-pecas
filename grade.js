@@ -1,6 +1,9 @@
 // Monta a grade de produtos do catálogo a partir do objeto "produtos" (produtos.js da pasta).
 // Para adicionar um produto basta criar o bloco no produtos.js e colocar a foto em img/.
 // Campo opcional "nomeCard": nome curto exibido no cartão e no WhatsApp (se faltar, usa "titulo").
+// Campo opcional "categoria": lista de categorias, ex.: ["Lavagem", "Acessórios"].
+//   Se algum produto da pasta tiver categoria, aparecem os botões de filtro acima da grade.
+// O botão "+" de cada cartão adiciona o produto ao orçamento (ver loja.js).
 (function () {
   const WHATSAPP = "5511985823312";
   const grade = document.getElementById("grade");
@@ -9,12 +12,86 @@
   const buscaInput = document.getElementById("busca-produto");
   const vazioMsg = document.getElementById("busca-vazia");
 
+  // Ordem em que as categorias aparecem nos botões (as que não estiverem aqui vão no fim)
+  const ORDEM_CATEGORIAS = [
+    "Lavagem", "Polimento", "Proteção", "Interior", "Plásticos",
+    "Pneus e Rodas", "Vidros", "Motor e Chassi", "Acessórios"
+  ];
+
+  let categoriaAtiva = "";
+
   function normalizar(texto) {
     return (texto || "")
       .toLowerCase()
       .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "");
+      .replace(/[̀-ͯ]/g, "");
   }
+
+  function categoriasDo(item) {
+    if (!item.categoria) return [];
+    return Array.isArray(item.categoria) ? item.categoria : [item.categoria];
+  }
+
+  // ---------- Botões de categoria ----------
+  const todasCategorias = [];
+  Object.keys(produtos).forEach(function (id) {
+    categoriasDo(produtos[id]).forEach(function (c) {
+      if (todasCategorias.indexOf(c) === -1) todasCategorias.push(c);
+    });
+  });
+  todasCategorias.sort(function (a, b) {
+    const ia = ORDEM_CATEGORIAS.indexOf(a), ib = ORDEM_CATEGORIAS.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
+
+  let barraCategorias = null;
+  if (todasCategorias.length) {
+    const estilo = document.createElement("style");
+    estilo.textContent =
+      ".cat-bar{display:flex;gap:.5rem;overflow-x:auto;padding:0 0 .9rem;margin-bottom:.4rem;scrollbar-width:thin;-webkit-overflow-scrolling:touch}" +
+      ".cat-chip{flex-shrink:0;border:1px solid rgba(255,255,255,.14);background:#0f172a;color:#cbd5e1;font-size:.82rem;font-weight:600;" +
+      "padding:.45rem .9rem;border-radius:9999px;cursor:pointer;transition:all .2s ease;font-family:inherit}" +
+      ".cat-chip:hover{border-color:var(--accent,#38bdf8);color:#fff}" +
+      ".cat-chip.ativo{background:var(--accent,#38bdf8);border-color:var(--accent,#38bdf8);color:#04111f}";
+    document.head.appendChild(estilo);
+
+    barraCategorias = document.createElement("div");
+    barraCategorias.className = "cat-bar";
+    barraCategorias.setAttribute("role", "toolbar");
+    barraCategorias.setAttribute("aria-label", "Filtrar por categoria");
+    ["Todos"].concat(todasCategorias).forEach(function (nome) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "cat-chip" + (nome === "Todos" ? " ativo" : "");
+      chip.textContent = nome;
+      chip.dataset.cat = nome === "Todos" ? "" : nome;
+      barraCategorias.appendChild(chip);
+    });
+    grade.parentNode.insertBefore(barraCategorias, grade);
+
+    barraCategorias.addEventListener("click", function (e) {
+      const chip = e.target.closest(".cat-chip");
+      if (!chip) return;
+      categoriaAtiva = chip.dataset.cat;
+      barraCategorias.querySelectorAll(".cat-chip").forEach(function (c) {
+        c.classList.toggle("ativo", c === chip);
+      });
+      renderizar(buscaInput ? buscaInput.value : "");
+      if (window.RonayLoja) window.RonayLoja.contar("categoria/" + (categoriaAtiva || "todos"), "Categoria: " + (categoriaAtiva || "Todos"));
+    });
+  }
+
+  // ---------- Grade ----------
+  const estiloCard = document.createElement("style");
+  estiloCard.textContent =
+    ".card-acoes{display:flex;gap:.45rem;padding:0 .85rem .85rem}" +
+    ".card-acoes .btn-zap{flex:1}" +
+    ".btn-orc{flex-shrink:0;width:42px;border-radius:6px;border:1.5px solid rgba(255,255,255,.18);background:transparent;" +
+    "color:#e2e8f0;font-size:1.25rem;font-weight:700;line-height:1;cursor:pointer;transition:all .2s ease;font-family:inherit}" +
+    ".btn-orc:hover{border-color:var(--accent,#38bdf8);color:var(--accent,#38bdf8)}" +
+    ".btn-orc.no-orcamento{background:var(--accent,#38bdf8);border-color:var(--accent,#38bdf8);color:#04111f}" +
+    "@media (max-width:640px){.card-acoes{padding:0 .65rem .65rem;gap:.35rem}.card-acoes .btn-zap{font-size:.8rem;padding:.6rem .3rem}.zap-extra{display:none}.btn-orc{width:36px}}";
+  document.head.appendChild(estiloCard);
 
   function renderizar(filtro) {
     const termo = normalizar(filtro).trim();
@@ -24,7 +101,8 @@
     Object.keys(produtos).forEach(function (id) {
       const item = produtos[id];
       const nome = item.nomeCard || item.titulo;
-      const textoBusca = normalizar(nome + " " + (item.titulo || "") + " " + (item.subtitulo || ""));
+      if (categoriaAtiva && categoriasDo(item).indexOf(categoriaAtiva) === -1) return;
+      const textoBusca = normalizar(nome + " " + (item.titulo || "") + " " + (item.subtitulo || "") + " " + categoriasDo(item).join(" "));
       if (termo && !textoBusca.includes(termo)) return;
 
       visiveis++;
@@ -64,29 +142,47 @@
       link.appendChild(imageBox);
       link.appendChild(body);
 
-      const rodape = document.createElement("div");
-      rodape.style.padding = "0 0.85rem 0.85rem";
+      const acoes = document.createElement("div");
+      acoes.className = "card-acoes";
       const zap = document.createElement("a");
       zap.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("Olá! Gostaria de cotar o " + nome);
       zap.target = "_blank";
       zap.rel = "noopener noreferrer";
       zap.className = "btn-zap";
-      zap.textContent = "Cotar no WhatsApp";
-      rodape.appendChild(zap);
+      zap.innerHTML = 'Cotar<span class="zap-extra"> no WhatsApp</span>';
+      zap.dataset.contar = "cotar/" + id;
+      zap.dataset.contarTitulo = "Cotar: " + nome;
+      acoes.appendChild(zap);
+
+      const orc = document.createElement("button");
+      orc.type = "button";
+      orc.className = "btn-orc";
+      orc.dataset.orcId = id;
+      orc.textContent = "+";
+      orc.title = "Adicionar ao orçamento";
+      orc.setAttribute("aria-label", "Adicionar " + nome + " ao orçamento");
+      acoes.appendChild(orc);
 
       card.appendChild(link);
-      card.appendChild(rodape);
+      card.appendChild(acoes);
       grade.appendChild(card);
     });
 
     if (vazioMsg) {
       vazioMsg.style.display = visiveis === 0 ? "block" : "none";
     }
+    if (window.RonayLoja) window.RonayLoja.marcarBotoes();
   }
 
   if (buscaInput) {
+    let esperaBusca;
     buscaInput.addEventListener("input", function () {
       renderizar(buscaInput.value);
+      clearTimeout(esperaBusca);
+      esperaBusca = setTimeout(function () {
+        const termo = buscaInput.value.trim();
+        if (termo.length >= 3 && window.RonayLoja) window.RonayLoja.contar("busca/" + normalizar(termo), "Busca: " + termo);
+      }, 1500);
     });
   }
 
