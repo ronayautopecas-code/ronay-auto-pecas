@@ -717,7 +717,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Verifique se a superfície está limpa, seca e fria.<br>2. Aplique uma névoa leve até cobrir a peça.<br>3. Aguarde secar por 15 minutos.<br>4. Para acabamento mais fosco, remova o excesso com microfibra.<br>⚠️ <strong>Importante:</strong> Aplique em ambiente aberto e com o motor desligado."
   },
   "verse": {
-    categoria: ["Plásticos", "Motor e Chassi"],
+    categoria: ["Plásticos"],
     nomeCard: "Verse Protetor de Plásticos, Borrachas e Motores Vonixx",
     titulo: "Verse Protetor de Plásticos, Borrachas e Motores",
     subtitulo: "Linha Vonixx • Renovador de Plásticos à Base d'Água",
