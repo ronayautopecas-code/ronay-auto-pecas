@@ -1,5 +1,6 @@
 const produtos = {
   "v-light": {
+    categoria: ["Proteção", "Vidros"],
     nomeCard: "Restaurador de farol V-light 20ml",
     titulo: "V-Light Coating Cerâmico para Faróis",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Alta Performance",
@@ -16,6 +17,7 @@ const produtos = {
   },
 
   "v-plastic": {
+    categoria: ["Proteção", "Plásticos"],
     nomeCard: "Vitrificador de Plásticos V-Plastic 20ml Vonixx",
     titulo: "V-Plastic Coating Cerâmico para Plásticos",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Plásticos Porosos",
@@ -32,6 +34,7 @@ const produtos = {
   },
 
 "v-paint": {
+    categoria: ["Proteção"],
     nomeCard: "Vitrificador de Pintura V-Paint 20ml Vonixx",
     titulo: "V-Paint Coating Cerâmico para Pintura",
     subtitulo: "Linha Vonixx Premium • Vitrificador de Pintura Automotiva",
@@ -49,6 +52,7 @@ const produtos = {
 },
 
 "acidus": {
+    categoria: ["Pneus e Rodas", "Motor e Chassi"],
     titulo: "Acidus Limpador Ácido 500ml",
     subtitulo: "Limpador Ácido para Rodas e Pneus",  
     status: "Sem estoque", //
@@ -64,6 +68,7 @@ const produtos = {
     aplicacao: "1. Aplique na superfície SECA E FRIA.<br>2. Esfregue com pincel ou escova macia.<br>3. Enxágue com água em abundância.<br>⚠️ <strong>Atenção:</strong> Não aplique na superfície molhada e não deixe o produto secar."
   },
 "alumax": {
+    categoria: ["Pneus e Rodas", "Motor e Chassi"],
     titulo: "Alumax Limpador Ácido para Alumínio 500ml",
     subtitulo: "Limpador Ácido para Superfícies de Alumínio", 
     status: "✔ Pronta Entrega",
@@ -79,6 +84,7 @@ const produtos = {
     aplicacao: "1. Dilua o produto na proporção 1:10.<br>2. Aplique com pulverizador resistente a ácidos.<br>3. Aguarde de 1 a 2 minutos.<br>4. Enxágue completamente com jato d’água.<br>⚠️ <strong>Atenção:</strong> Não deixe o produto secar na superfície."
   },
   "aromatizante": {
+    categoria: ["Interior"],
     nomeCard: "Aromatizantes Vintex 1,5L",
     titulo: "Aromatizante Vintex 1,5L",
     subtitulo: "Aromatizante Automotivo de Longa Duração",
@@ -95,6 +101,7 @@ const produtos = {
     aplicacao: "1. Pulverize no interior do veículo ou ambiente.<br>2. Mantenha portas e vidros fechados.<br>3. Deixe agir por no mínimo 10 minutos."
   },
   "bactran": {
+    categoria: ["Interior"],
     nomeCard: "Limpador Bactericida Bactran 1,5L Vonixx Concentrado",
     titulo: "Bactran Limpador Bactericida 1,5L",
     subtitulo: "Limpador Bactericida Concentrado para Superfícies",
@@ -111,6 +118,7 @@ const produtos = {
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Pulverize a 20–30 cm, sem encharcar.<br>3. Aguarde 5 minutos e esfregue com escova macia.<br>4. Faça a extração e depois extraia com enxágue."
 },
 "extractus": {
+    categoria: ["Interior"],
     nomeCard: "Limpador Super Concentrado Linha Vsc Extractus 1,5L",
     titulo: "Extractus Limpador Super Concentrado 1,5L",
     subtitulo: "Limpador Super Concentrado para Limpeza Pesada",
@@ -127,6 +135,7 @@ const produtos = {
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Pulverize a 20–30 cm da superfície.<br>3. Aguarde 2 minutos e esfregue com escova macia.<br>4. Faça a extração e repita com enxágue."
   },
   "blendallinone": {
+    categoria: ["Polimento", "Proteção"],
     titulo: "Blend All In One 500 ml",
     subtitulo: "Limpador Multiuso para Superfícies",
     status: "✔ Pronta Entrega",
@@ -142,6 +151,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique de 4 a 5 gotas na boina.<br>3. Trabalhe em áreas de até 60 × 60 cm.<br>4. Remova com uma microfibra macia."
   }, 
   "blendblack": {
+    categoria: ["Proteção"],
     nomeCard: "Blend Spray Black Edition cera híbrida com SiO2 e carnaúba",
     titulo: "Blend Spray Black Edition 500 ml",
     subtitulo: "Cera Híbrida para Proteção e Brilho",
@@ -158,6 +168,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado, pulverize na pintura.<br>3. Trabalhe em áreas de até 60 × 60 cm.<br>4. Sem deixar secar, finalize com microfibra seca."
   },
   "blendwax": {
+    categoria: ["Proteção"],
     titulo: "Blend Spray Wax cera híbrida com SiO2 e carnaúba",
     subtitulo: "Cera Híbrida para Proteção e Brilho",
     status: "✔ Pronta Entrega",
@@ -173,6 +184,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado, pulverize na pintura.<br>3. Trabalhe em áreas de até 60 × 60 cm.<br>4. Sem deixar secar, finalize com microfibra seca."
   },
   "blendcleanerwax": {
+    categoria: ["Proteção", "Polimento"],
     titulo: "Blend Cleaner Wax Cera Limpadora",
     subtitulo: "Cera Limpadora para Limpeza e Proteção",
     status: "✔ Pronta Entrega",
@@ -188,6 +200,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique com espuma ou microfibra.<br>3. Espalhe em movimentos circulares.<br>4. Aguarde de 5 a 30 minutos e remova."
   },
   "blendcleanerblack": {
+    categoria: ["Proteção", "Polimento"],
     titulo: "Blend Cleaner Black Edition Cera Limpadora",
     subtitulo: "Cera Limpadora para Limpeza e Proteção",
     status: "✔ Pronta Entrega",
@@ -203,6 +216,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique com espuma ou microfibra.<br>3. Espalhe em movimentos circulares.<br>4. Aguarde de 5 a 30 minutos e remova."
   },
   "cheirinhos": {
+    categoria: ["Interior"],
     nomeCard: "Cheirinhos Da Vonixx 5 cheiros",
     titulo: "Cheirinhos Da Vonixx 5 aromas",
     subtitulo: "Cheiros para Ambientes",
@@ -219,6 +233,7 @@ const produtos = {
     aplicacao: "1. Retire o aromatizante da embalagem.<br>2. Remova o plástico lentamente e de forma gradual.<br>3. Pendure em local adequado, sem encostar nas superfícies."
   },
   "cherry": {
+    categoria: ["Proteção"],
     titulo: "Cera Cherry Remove micro-riscos e impurezas",
     subtitulo: "Cera de Alta Performance para Pintura Automotiva",
     status: "✔ Pronta Entrega",
@@ -234,6 +249,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique com espuma ou microfibra em toda a pintura.<br>3. Aguarde pelo menos 5 minutos.<br>4. Remova com uma microfibra limpa, macia e seca."
   },
   "ecoblack": {
+    categoria: ["Pneus e Rodas"],
     titulo: "Finalizador para caixa de rodas",
     subtitulo: "Produto para Manutenção de Caixas de Rodas",
     status: "✔ Pronta Entrega",
@@ -249,6 +265,7 @@ const produtos = {
     aplicacao: "1. Limpe completamente as caixas de roda.<br>2. Pulverize uma pequena quantidade uniformemente.<br>3. Aguarde a secagem por 10 minutos."
   },
   "flexus": {
+    categoria: ["Interior", "Plásticos"],
     titulo: "Limpador e condicionador 2 em 1",
     subtitulo: "Produto para Limpeza e Condicionamento de Superfícies",
     status: "✔ Pronta Entrega",
@@ -264,6 +281,7 @@ const produtos = {
     aplicacao: "1. Pulverize uma pequena quantidade nos plásticos.<br>2. Espalhe com uma toalha de microfibra.<br>3. Se necessário, repita a operação."
   },
   "focus": {
+    categoria: ["Vidros"],
     titulo: "Removedor de marcas d'água focus",
     subtitulo: "Produto para Remoção de Marca d'Água em Superfícies",
     status: "✔ Pronta Entrega",
@@ -279,6 +297,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique algumas gotas em um aplicador.<br>3. Esfregue com pressão em áreas de 30 × 30 cm.<br>4. Remova com água ou uma microfibra."
   },
   "gladius": {
+    categoria: ["Proteção"],
     titulo: "Gladius Limpador Alcalino 500ml",
     subtitulo: "Limpador Alcalino para Superfícies Pesadas",
     status: "✔ Pronta Entrega",
@@ -294,6 +313,7 @@ const produtos = {
     aplicacao: "1. Agite bem antes de usar.<br>2. Lave e seque completamente o veículo.<br>3. Pulverize em áreas de até 60 × 60 cm.<br>4. Espalhe e finalize com outra microfibra."
   },
   "glazyantifog": {
+    categoria: ["Vidros"],
     titulo: "Glazy anti fog limpa vidros 500ml",
     subtitulo: "Limpador antiembaçante para Vidros",
     status: "✔ Pronta Entrega",
@@ -309,6 +329,7 @@ const produtos = {
     aplicacao: "1. Pulverize no lado interno do vidro.<br>2. Espalhe com uma microfibra limpa e seca.<br>3. Aguarde de 20 a 30 segundos.<br>4. Finalize com outra microfibra seca."
   },
   "glazy": {
+    categoria: ["Vidros"],
     titulo: "Glazy limpa vidros redutor de riscos",
     subtitulo: "Limpador para Vidros com Propriedades Redutoras de Riscos",
     status: "✔ Pronta Entrega",
@@ -328,6 +349,7 @@ const produtos = {
     aplicacao: "1. Pulverize uma pequena quantidade no vidro.<br>2. Espalhe rapidamente com uma microfibra.<br>3. Vire a microfibra e faça o acabamento.<br>4. Se necessário, repita a operação."
   },
   "hidracouro": {
+    categoria: ["Interior"],
     nomeCard: "Hidracouro Condicionador para couro",
     titulo: "Hidracouro Condicionador de Couro 500ml",
     subtitulo: "Condicionador para Couro Automotivo",
@@ -344,6 +366,7 @@ const produtos = {
     aplicacao: "1. Limpe previamente com Higicouro.<br>2. Aplique com um aplicador de espuma.<br>3. Espalhe até a completa hidratação.<br>4. Para aspecto fosco, finalize com microfibra seca."
   },
   "higicouro": {
+    categoria: ["Interior"],
     titulo: "Higicouro Limpador de Couro 500ml",
     subtitulo: "Limpador para Couro Automotivo",
     status: "✔ Pronta Entrega",
@@ -359,6 +382,7 @@ const produtos = {
     aplicacao: "1. Pulverize uma pequena quantidade no couro.<br>2. Aguarde 30 segundos.<br>3. Esfregue com aplicador ou escova macia.<br>4. Remova com uma microfibra levemente úmida."
   },
   "hybridwax": {
+    categoria: ["Proteção"],
     titulo: "Hybrid Wax Cera de carnaúba Híbrida",
     subtitulo: "Cera para Veículos com Propriedades Híbridas",
     status: "✔ Pronta Entrega",
@@ -374,6 +398,7 @@ const produtos = {
     aplicacao: "1. Aplique pouco produto na pintura limpa e seca.<br>2. Espalhe com o aplicador em movimentos uniformes.<br>3. Aguarde de 5 a 10 minutos.<br>4. Remova com uma microfibra até obter brilho."
   },
 "darker": {
+    categoria: ["Pneus e Rodas"],
     nomeCard: "Darker pretinho e renovador de Pneus",
     titulo: "Darker pretinho e renovador de pneus e borrachas",
     subtitulo: "Pretinho e renovador de pneus e borrachas",
@@ -389,6 +414,7 @@ const produtos = {
     ],
     aplicacao: "1. Limpe e seque bem a superfície.<br>2. Agite bem antes de usar.<br>3. Aplique uniformemente com trincha ou pincel.<br>4. Aguarde 30 minutos para secar."  },
 "delet": {
+    categoria: ["Pneus e Rodas"],
     titulo: "Delet Limpador de Pneus e Borrachas",
     subtitulo: "Limpador para Pneus e Borrachas Automotivas",
     status: "✔ Pronta Entrega",
@@ -404,6 +430,7 @@ const produtos = {
     aplicacao: "1. Com o pneu seco, pulverize o produto.<br>2. Aguarde de 30 a 60 segundos.<br>3. Esfregue completamente com uma escova.<br>4. Enxágue com um jato d'água."
   },
 "hydrox": {
+    categoria: ["Proteção"],
     nomeCard: "Hydrox Fast Coating cerâmico hidrorreativo",
     titulo: "Hydrox Coating Hidrorreativo 500ml",
     subtitulo: "Selante Hidrorreativo Cerâmico",
@@ -419,6 +446,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Lave bem o veículo.<br>2. Com o carro molhado e frio, pulverize o produto.<br>3. Enxágue imediatamente com alta pressão.<br>4. Seque completamente o veículo."
 },
 "hydroxwash": {
+    categoria: ["Lavagem"],
     titulo: "Hydrox Wash Lava Autos Cerâmico",
     subtitulo: "Lavação Cerâmica para Veículos",
     status: "✔ Pronta Entrega",
@@ -434,6 +462,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Faça uma pré-lavagem para remover o excesso de sujeira.<br>2. Agite lentamente e dilua o produto.<br>3. Lave com luva de microfibra, sem deixar secar.<br>4. Enxágue completamente e seque o veículo.<br>🧪 <strong>Diluição:</strong> Canhão de espuma: 50 a 150 ml por litro de água | Balde: de 1:20 até 1:100."
 },
 "impact": {
+    categoria: ["Lavagem", "Motor e Chassi"],
     nomeCard: "Impact Desengraxante para limpeza pesada",
     titulo: "Impact Desengraxante para Limpeza Pesada",
     subtitulo: "Limpador Desengraxante Concentrado",
@@ -450,6 +479,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Pulverize a solução na superfície.<br>3. Esfregue até desprender a sujeira."
   },
   "sinergypaint": {
+    categoria: ["Proteção"],
     nomeCard: "Sinergy Paint Coating Spray para Pintura 500ml Vonixx",
     titulo: "Sinergy Paint Coating Spray para Pintura 500ml",
     subtitulo: "Linha Vonixx • Coating Spray com Tecnologia Carbosiloxy",
@@ -466,6 +496,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Confirme que a pintura está limpa e seca.<br>2. Aplique uma pequena quantidade em uma microfibra limpa e seca.<br>3. Espalhe com movimentos laterais em áreas de até 60 × 60 cm.<br>4. Após 10 segundos, finalize com outra microfibra limpa e seca.<br>5. Repita até cobrir todo o veículo.<br>⏳ <strong>Cura:</strong> Cerca de 1 hora."
   },
   "sinergyplastic": {
+    categoria: ["Plásticos", "Proteção"],
     nomeCard: "Sinergy Plástico Revestimento para Plásticos 500ml Vonixx",
     titulo: "Sinergy Plástico Revestimento para Plásticos 500ml",
     subtitulo: "Linha Vonixx • Protetor de Plásticos com Tecnologia Carbosiloxy",
@@ -482,6 +513,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Certifique-se de que o plástico está limpo e seco.<br>2. Aplique pouca quantidade diretamente no plástico ou em uma microfibra.<br>3. Finalize imediatamente com outra microfibra limpa e seca, espalhando sem deixar manchas ou excesso.<br>4. Confira a uniformidade e repita até concluir.<br>⏳ <strong>Cura:</strong> 1 hora."
   },
   "sintra": {
+    categoria: ["Interior"],
     nomeCard: "Sintra Fast Limpador Bactericida Vonixx",
     titulo: "Sintra Fast Limpador Bactericida",
     subtitulo: "Linha Vonixx • Limpador Bactericida para o Interior do Veículo",
@@ -498,6 +530,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Pulverize o produto sobre a superfície a ser limpa.<br>2. Esfregue com pincel, escova macia ou aplicador de espuma em movimentos circulares até soltar a sujeira.<br>3. Retire o excesso com microfibra úmida e seque com microfibra seca.<br>🦠 <strong>Desinfecção:</strong> Produto puro, 30 minutos de contato."
   },
   "sio2": {
+    categoria: ["Proteção"],
     nomeCard: "SiO2-PRO Selante Cerâmico Spray 500ml Vonixx",
     titulo: "SiO2-PRO Selante Cerâmico Spray 500ml",
     subtitulo: "Linha Vonixx • Manutenção de Vitrificação",
@@ -514,6 +547,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Garanta que a superfície esteja limpa e seca.<br>2. Agite bem antes do uso.<br>3. Pulverize uma névoa leve em áreas de até 60 × 60 cm.<br>4. Finalize com microfibra limpa e seca, virando-a com frequência.<br>5. Repita até cobrir todo o veículo. Se surgirem manchas, repita o passo 4."
   },
   "strike": {
+    categoria: ["Lavagem"],
     nomeCard: "Strike Removedor de Piche e Cola Vonixx",
     titulo: "Strike Removedor de Piche e Cola",
     subtitulo: "Linha Vonixx • Removedor de Piche e Resíduos de Adesivos",
@@ -530,6 +564,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Pulverize uma pequena quantidade na área a ser limpa.<br>2. Aguarde 1 minuto e esfregue com pincel ou microfibra até a contaminação se soltar.<br>3. Pulverize água em abundância e continue esfregando.<br>4. Seque com uma microfibra limpa e seca.<br>⚠️ <strong>Atenção:</strong> Faça um teste em uma pequena área antes. Não use em faróis ou policarbonato."
   },
   "toalha": {
+    categoria: ["Acessórios"],
     nomeCard: "Toalha de Microfibra Vintex 40x40cm 350gsm",
     titulo: "Toalha de Microfibra Vintex 40x40cm 350gsm",
     subtitulo: "Linha Vintex by Vonixx • Toalha de Microfibra",
@@ -546,6 +581,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Use a toalha limpa e seca para acabamento ou levemente úmida para limpeza.<br>2. Lave separada de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
   },
   "v10": {
+    categoria: ["Polimento"],
     nomeCard: "V10 Polidor de Corte 500ml Vonixx",
     titulo: "V10 Polidor de Corte 500ml",
     subtitulo: "Linha Vonixx Asiática • Corte para Vernizes Macios",
@@ -562,6 +598,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem e limpe a superfície.<br>2. Use politriz com boina de corte.<br>3. Aplique produto para uma área de 50 × 50 cm e pola com pressão moderada até o brilho desejado.<br>4. Repita se necessário e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 1.200 a 1.400 rpm | Roto orbital 2.800 a 3.520 opm."
   },
   "v20": {
+    categoria: ["Polimento"],
     nomeCard: "V20 Polidor de Refino 500ml Vonixx",
     titulo: "V20 Polidor de Refino 500ml",
     subtitulo: "Linha Vonixx Asiática • Refino para Vernizes Macios",
@@ -578,6 +615,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Limpe bem a superfície.<br>3. Use boina de espuma média e pola com pressão moderada até o brilho desejado.<br>4. Repita se necessário e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 1.000 a 1.200 rpm | Roto orbital 2.240 a 2.880 opm."
   },
   "v30": {
+    categoria: ["Polimento"],
     nomeCard: "V30 Polidor de Lustro 500ml Vonixx",
     titulo: "V30 Polidor de Lustro 500ml",
     subtitulo: "Linha Vonixx Asiática • Lustro para Vernizes Macios",
@@ -594,6 +632,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem e confirme que a superfície está limpa e fria.<br>2. Com a politriz desligada, espalhe uma pequena quantidade na área.<br>3. Use boina de lustro e trabalhe áreas de 50 × 50 cm com leve pressão.<br>4. Observe o brilho e remova o excesso com microfibra.<br>⚙️ <strong>Velocidade:</strong> Rotativa 800 a 1.000 rpm | Roto orbital 1.600 a 2.240 opm."
   },
   "v40": {
+    categoria: ["Polimento"],
     nomeCard: "V40 Polidor 4 em 1 500ml Vonixx",
     titulo: "V40 Polidor 4 em 1 500ml",
     subtitulo: "Linha Vonixx Asiática • Polidor 4 em 1 para Vernizes Macios",
@@ -610,6 +649,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Certifique-se de que a superfície está limpa e seca.<br>3. Escolha a boina conforme a etapa e aplique o produto na peça.<br>4. Pola áreas de até 50 × 50 cm com pressão moderada até o brilho desejado.<br>⚙️ <strong>Velocidade:</strong> Rotativa 800 a 1.400 rpm | Roto orbital 1.600 a 4.800 opm."
   },
   "vcut": {
+    categoria: ["Polimento"],
     nomeCard: "V-Cut Polidor de Corte e Refino 500ml Vonixx",
     titulo: "V-Cut Polidor de Corte e Refino 500ml",
     subtitulo: "Linha Vonixx VHP • Corte para Vernizes Duros (E1 > E2)",
@@ -626,6 +666,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até obter o brilho desejado.<br>4. Limpe com microfibra limpa e seca. Repita se necessário."
   },
   "veco": {
+    categoria: ["Lavagem"],
     nomeCard: "V-Eco Fast Lavagem Ecológica 500ml Vonixx",
     titulo: "V-Eco Fast Lavagem Ecológica 500ml",
     subtitulo: "Linha Vonixx • Lavagem a Seco Biodegradável",
@@ -642,6 +683,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Pulverize em uma área de até 60 × 60 cm.<br>2. Remova a sujeira com microfibra em movimentos laterais.<br>3. Reaplique em menor quantidade e faça o acabamento com microfibra limpa e seca.<br>Obs.: Em caso de manchas, repita a operação."
   },
   "verniz": {
+    categoria: ["Motor e Chassi"],
     nomeCard: "Verniz de Motor 1,5L Vonixx",
     titulo: "Verniz de Motor 1,5L",
     subtitulo: "Linha Vonixx • Filme de Proteção para o Cofre do Motor",
@@ -658,6 +700,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Certifique-se de que a superfície está limpa e seca.<br>2. Use pistola ou pulverizador resistente a solventes.<br>3. Aplique uma névoa leve até cobrir a peça.<br>4. Aguarde secar por alguns minutos.<br>5. Para acabamento mais fosco, remova o excesso com microfibra."
   },
   "vernizspray": {
+    categoria: ["Motor e Chassi"],
     nomeCard: "Verniz de Motor Spray Aerossol Vonixx",
     titulo: "Verniz de Motor Spray Aerossol",
     subtitulo: "Linha Vonixx • Filme de Proteção para o Cofre do Motor",
@@ -674,6 +717,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Verifique se a superfície está limpa, seca e fria.<br>2. Aplique uma névoa leve até cobrir a peça.<br>3. Aguarde secar por 15 minutos.<br>4. Para acabamento mais fosco, remova o excesso com microfibra.<br>⚠️ <strong>Importante:</strong> Aplique em ambiente aberto e com o motor desligado."
   },
   "verse": {
+    categoria: ["Plásticos", "Motor e Chassi"],
     nomeCard: "Verse Protetor de Plásticos, Borrachas e Motores Vonixx",
     titulo: "Verse Protetor de Plásticos, Borrachas e Motores",
     subtitulo: "Linha Vonixx • Renovador de Plásticos à Base d'Água",
@@ -690,6 +734,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe bem a superfície.<br>2. Dilua conforme a tabela do rótulo e coloque em um pulverizador.<br>3. Pulverize e faça o acabamento com aplicador de espuma ou microfibra.<br>🧪 <strong>Diluição:</strong> Use água limpa. A solução diluída dura no máximo 10 dias."
   },
   "vexus": {
+    categoria: ["Pneus e Rodas", "Motor e Chassi"],
     nomeCard: "Vexus Limpador de Rodas e Motores Vonixx",
     titulo: "Vexus Limpador de Rodas e Motores",
     subtitulo: "Linha Vonixx • Limpador de Alta Performance",
@@ -706,6 +751,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Pulverize uma pequena quantidade na superfície fria.<br>2. Esfregue com escova ou pincel até a sujeira se soltar.<br>3. Enxágue com jato d'água e seque."
   },
   "vfinish": {
+    categoria: ["Polimento"],
     nomeCard: "V-Finish Polidor de Super Lustro 500ml Vonixx",
     titulo: "V-Finish Polidor de Super Lustro 500ml",
     subtitulo: "Linha Vonixx VHP • Lustro para Vernizes Duros (E3+)",
@@ -722,6 +768,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique uma pequena quantidade com aplicador de espuma, em movimentos circulares.<br>3. Aguarde secar por pelo menos 15 minutos.<br>4. Remova com microfibra limpa e seca até o brilho desejado.<br>⚙️ <strong>Dica:</strong> Para melhor resultado, use roto orbital com boina macia."
   },
   "vfloc": {
+    categoria: ["Lavagem"],
     nomeCard: "V-Floc Lava Autos Concentrado Vonixx",
     titulo: "V-Floc Lava Autos Concentrado",
     subtitulo: "Linha Vonixx • Shampoo Automotivo pH Neutro",
@@ -738,6 +785,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Faça a pré-lavagem para retirar o excesso de sujeira.<br>2. Dilua cerca de 10 ml em 4 litros de água.<br>3. Lave com luva de microfibra, de cima para baixo.<br>4. Enxágue até retirar todo o produto e seque.<br>🧪 <strong>Diluição:</strong> Snow Foam 1:20 | Balde 1:400."
   },
   "vpolish": {
+    categoria: ["Polimento"],
     nomeCard: "V-Polish Polidor de Refino e Lustro 500ml Vonixx",
     titulo: "V-Polish Polidor de Refino e Lustro 500ml",
     subtitulo: "Linha Vonixx VHP • Refino para Vernizes Duros (E2 > E3)",
@@ -754,6 +802,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe e descontamine bem a superfície.<br>2. Aplique produto para uma área de até 50 × 50 cm.<br>3. Pola até atingir o brilho desejado.<br>4. Retire o excesso com microfibra limpa e seca. Repita se necessário."
   },
   "luvaretratil": {
+    categoria: ["Acessórios", "Vidros"],
     nomeCard: "Limpa-Vidros Retrátil Vonixx",
     titulo: "Limpa-Vidros Retrátil",
     subtitulo: "Linha Vonixx • Acessório para Limpeza de Vidros",
@@ -770,6 +819,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Ajuste o cabo no comprimento desejado.<br>2. Posicione a microfibra sobre o vidro.<br>3. Passe por toda a superfície com movimentos uniformes.<br>4. Use a articulação para alcançar cantos e bordas.<br>5. Após o uso, lave e seque a microfibra."
   },
   "makker": {
+    categoria: ["Polimento"],
     nomeCard: "Makker 2.0 Maquiador Automotivo 500ml Vonixx",
     titulo: "Makker 2.0 Maquiador Automotivo 500ml",
     subtitulo: "Linha Vonixx • Maquiador e Renovador de Pintura",
@@ -786,6 +836,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem e aplique uma pequena quantidade em aplicador de espuma ou microfibra.<br>2. Espalhe na pintura em movimentos circulares e uniformes.<br>3. Aguarde secar por no mínimo 5 minutos.<br>4. Remova o excesso com microfibra até o brilho desejado.<br>⚠️ <strong>Atenção:</strong> Não use em superfícies quentes ou úmidas."
   },
   "native": {
+    categoria: ["Proteção"],
     nomeCard: "Native Spray Wax Cera de Carnaúba 500ml Vonixx",
     titulo: "Native Spray Wax Cera de Carnaúba 500ml",
     subtitulo: "Linha Vonixx • Brazilian Carnaúba Spray Wax",
@@ -802,6 +853,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Após lavar o veículo, pulverize em uma área de até 60 × 60 cm.<br>3. Sem deixar secar, espalhe com uma microfibra limpa e seca.<br>4. Faça o acabamento com outra microfibra até o brilho desejado."
   },
   "panovidro": {
+    categoria: ["Acessórios", "Vidros"],
     nomeCard: "Pano de Microfibra para Vidros Vintex 40x40cm 260gsm",
     titulo: "Pano de Microfibra para Vidros Vintex 40x40cm 260gsm",
     subtitulo: "Linha Vintex by Vonixx • Microfibra para Vidros",
@@ -818,6 +870,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Use com o limpa vidros de sua preferência.<br>2. Limpe e faça o acabamento com o pano seco.<br>3. Lave separado de outros tecidos, sem amaciante, e deixe secar à sombra."
   },
   "pincelexterno": {
+    categoria: ["Acessórios"],
     nomeCard: "Kit 5 Pincéis de Detalhamento Externo Vonixx",
     titulo: "Kit de Pincéis para Detalhamento Automotivo Externo",
     subtitulo: "Linha Vonixx • Kit com 5 Pincéis",
@@ -834,6 +887,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "Indicado para rodas, escapamento, chassi, parafusos, motor, grades, cantos de faróis e vidros, soleiras, para-choques, maçanetas e corrente de moto.<br>⚠️ <strong>Atenção:</strong> Não indicado para a pintura externa."
   },
   "pincelinterno": {
+    categoria: ["Acessórios", "Interior"],
     nomeCard: "Kit 5 Pincéis de Detalhamento Interno Vonixx",
     titulo: "Kit de Pincéis para Detalhamento Automotivo Interno",
     subtitulo: "Linha Vonixx • Kit com 5 Pincéis de Cerdas Macias",
@@ -850,6 +904,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "Indicado para costuras de bancos de couro e tecido, volante, rádio, saídas de ar, painel, emblemas e cantos de difícil acesso.<br>🧼 <strong>Cuidados:</strong> Após lavar, deixe secar completamente e guarde em local limpo e seco."
   },
   "plus": {
+    categoria: ["Proteção", "Polimento"],
     nomeCard: "Carnaúba Plus Cera de Limpeza 500ml Vonixx",
     titulo: "Carnaúba Plus Cera Limpadora e Protetora 500ml",
     subtitulo: "Linha Vonixx • Cleaner Wax com Carnaúba Cearense",
@@ -866,6 +921,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Aplique uma pequena quantidade na superfície limpa e seca com aplicador de espuma, em movimentos circulares.<br>3. Aguarde alguns minutos para secar.<br>4. Remova com microfibra limpa e seca até o brilho desejado."
   },
   "pretinho": {
+    categoria: ["Pneus e Rodas"],
     nomeCard: "Pneu Pretinho Vintex Brilho Intenso e Duradouro",
     titulo: "Pneu Pretinho Vintex",
     subtitulo: "Linha Vintex by Vonixx • Finalizador para Pneus",
@@ -882,6 +938,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Lave e seque bem o pneu.<br>2. Aplique com aplicador de espuma ou pincel, de forma uniforme.<br>3. Aguarde secar antes de rodar com o veículo.<br>🧪 <strong>Diluição:</strong> Siga a indicação do rótulo."
   },
   "prizm": {
+    categoria: ["Vidros"],
     nomeCard: "Prizm Restaurador de Vidros 500ml Vonixx",
     titulo: "Prizm Restaurador de Vidros 500ml",
     subtitulo: "Linha Vonixx • Removedor de Marcas d'Água",
@@ -898,6 +955,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Teste em uma pequena área do vidro.<br>2. Aplique uma pequena quantidade em uma microfibra.<br>3. Esfregue em vai e vem, com pressão moderada, em áreas de até 60 × 60 cm, por pelo menos 40 segundos, sem deixar secar.<br>4. Enxágue com bastante água.<br>⚠️ <strong>Atenção:</strong> Não aplique em espelhos."
   },
   "rejuvex": {
+    categoria: ["Plásticos"],
     nomeCard: "Rejuvex Revitalizador de Plásticos Externos 400g Vintex",
     titulo: "Rejuvex Revitalizador de Plásticos Externos 400g",
     subtitulo: "Linha Vintex by Vonixx • Revitalizador em Pasta",
@@ -914,6 +972,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe e seque bem o plástico.<br>2. Aplique uma pequena quantidade com aplicador de espuma.<br>3. Espalhe de forma uniforme até a revitalização completa.<br>4. Remova o excesso com microfibra, se necessário."
   },
   "removex": {
+    categoria: ["Motor e Chassi", "Lavagem"],
     nomeCard: "Removex Desengraxante Limpeza Pesada 1,5L Vintex",
     titulo: "Removex Desengraxante Limpeza Pesada 1,5L",
     subtitulo: "Linha Vintex by Vonixx • Limpador de Chassi",
@@ -930,6 +989,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Dilua conforme o nível de sujeira, seguindo o rótulo.<br>2. Aplique com pulverizador na superfície fria.<br>3. Aguarde agir, sem deixar secar, e esfregue se necessário.<br>4. Enxágue com bastante água."
   },
   "restaurax": {
+    categoria: ["Plásticos"],
     nomeCard: "Restaurax Restaurador de Plásticos Vonixx",
     titulo: "Restaurax Restaurador de Plásticos",
     subtitulo: "Linha Vonixx • Renova e Restaura Plásticos",
@@ -946,6 +1006,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe bem a superfície.<br>2. Aplique com aplicador de espuma até a restauração completa.<br>3. Para menos brilho, faça o acabamento com microfibra.<br>🔄 <strong>Reaplicação:</strong> A cada 60 dias nas áreas externas e a cada 6 meses nas internas."
   },
   "revelax": {
+    categoria: ["Polimento"],
     nomeCard: "Revelax Revelador de Hologramas 500ml Vonixx",
     titulo: "Revelax Revelador de Hologramas 500ml",
     subtitulo: "Linha Vonixx • Inspeção e Preparação da Pintura",
@@ -962,6 +1023,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Certifique-se de que a superfície está fria.<br>2. Pulverize uma pequena quantidade em uma microfibra.<br>3. Espalhe na pintura até o produto desaparecer.<br>4. Repita se necessário."
   },
   "revox": {
+    categoria: ["Pneus e Rodas"],
     nomeCard: "Revox Selante Sintético para Pneus 500ml Vonixx",
     titulo: "Revox Selante Sintético para Pneus 500ml",
     subtitulo: "Linha Vonixx • Proteção e Brilho para Pneus",
@@ -978,6 +1040,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe bem os pneus.<br>2. Espalhe o produto de forma uniforme com espuma ou aplicador de pneus.<br>3. Para mais brilho, faça nova aplicação após 5 minutos.<br>💡 <strong>Dica:</strong> Menos produto deixa o acabamento mais fosco."
   },
   "sanitizante": {
+    categoria: ["Interior"],
     nomeCard: "Sanitizante Finalizador 1,5L Vonixx",
     titulo: "Sanitizante Finalizador 1,5L",
     subtitulo: "Linha Vonixx • Finalizador para Estofados, Carpetes e Tapetes",
@@ -994,6 +1057,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Depois de lavar o estofado, aplique uma névoa fina do produto diluído.<br>2. Aguarde 10 minutos.<br>3. Faça a extração ou aspiração sem enxágue, para manter o residual.<br>🧪 <strong>Diluição:</strong> 1:10."
   },
   "shiny": {
+    categoria: ["Pneus e Rodas"],
     nomeCard: "Shiny Proteção e Brilho para Pneus 500ml Vonixx",
     titulo: "Shiny Proteção e Brilho para Pneus 500ml",
     subtitulo: "Linha Vonixx • Revitalizador de Pneus",
@@ -1010,6 +1074,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Higienize bem o pneu.<br>2. Aplique com aplicador de espuma.<br>3. Continue até a revitalização completa.<br>4. Repita se necessário. Não diluir."
   },
   "toalha350": {
+    categoria: ["Acessórios", "Lavagem"],
     nomeCard: "Toalha de Microfibra Dupla Face Vonixx 50x90cm 350gsm",
     titulo: "Toalha de Microfibra Dupla Face 50x90cm 350gsm",
     subtitulo: "Linha Vonixx • Toalha de Microfibra",
@@ -1026,6 +1091,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Use o lado felpudo para secagem e o lado curto para acabamento.<br>2. Lave separada de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
   },
   "toalha600": {
+    categoria: ["Acessórios", "Lavagem"],
     nomeCard: "Toalha de Microfibra Felpuda Vonixx 50x90cm 600gsm",
     titulo: "Toalha de Microfibra Felpuda 50x90cm 600gsm",
     subtitulo: "Linha Vonixx • Toalha de Secagem",
@@ -1042,6 +1108,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Após o enxágue, apoie a toalha na pintura e puxe suavemente.<br>2. Torça quando estiver encharcada e continue.<br>3. Lave separada de outros tecidos, sem amaciante, e deixe secar à sombra."
   },
   "tokfinal": {
+    categoria: ["Proteção"],
     nomeCard: "Tok Final Cera Rápida de Carnaúba 500ml Vonixx",
     titulo: "Carnaúba Tok Final Cera Rápida 500ml",
     subtitulo: "Linha Vonixx • Manutenção do Polimento",
@@ -1058,6 +1125,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Após lavar e secar o veículo, pulverize em uma área de até 60 × 60 cm.<br>3. Faça o acabamento com microfibra até o brilho desejado.<br>4. Repita até concluir o veículo."
   },
   "tryon": {
+    categoria: ["Plásticos", "Interior"],
     nomeCard: "Tryon Condicionador de Plásticos 3 em 1 500ml Vonixx",
     titulo: "Tryon Condicionador de Plásticos 3 em 1 500ml",
     subtitulo: "Linha Vonixx • Plásticos Internos, Externos e Borrachas",
@@ -1074,6 +1142,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Limpe e seque a superfície.<br>2. Aplique uma pequena quantidade com aplicador de espuma, sem deixar manchas.<br>3. Continue até a restauração completa.<br>💡 <strong>Dica:</strong> Em plásticos muito ressecados, faça duas aplicações."
   },
   "aplicador": {
+    categoria: ["Acessórios"],
     nomeCard: "Aplicador de Espuma Zacs",
     titulo: "Aplicador de Espuma Zacs",
     subtitulo: "Acessório de Aplicação • Linha Zacs",
@@ -1090,6 +1159,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Aplique uma pequena quantidade do produto no aplicador.<br>2. Espalhe na superfície com movimentos uniformes.<br>3. Após o uso, lave com água e sabão neutro e deixe secar à sombra."
   },
   "aplicadorpneu": {
+    categoria: ["Acessórios", "Pneus e Rodas"],
     nomeCard: "Aplicador de Pretinho para Pneus Vintex",
     titulo: "Aplicador de Pretinho para Pneus",
     subtitulo: "Linha Vintex by Vonixx • Acessório para Pneus",
@@ -1106,6 +1176,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Com o pneu limpo e seco, aplique o produto no aplicador.<br>2. Espalhe pela lateral do pneu de forma uniforme.<br>3. Após o uso, lave com água e deixe secar."
   },
   "escovacorrente": {
+    categoria: ["Acessórios"],
     nomeCard: "Escova para Limpeza de Corrente de Moto Vonixx",
     titulo: "Escova para Limpeza de Corrente de Moto",
     subtitulo: "Linha Vonixx • Acessório para Motos",
@@ -1122,6 +1193,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Aplique um desengraxante na corrente.<br>2. Encaixe a escova na corrente e gire a roda devagar.<br>3. Use a ponta de cerdas na coroa e no pinhão.<br>4. Enxágue, seque e lubrifique a corrente."
   },
   "escovafuroroda": {
+    categoria: ["Acessórios", "Pneus e Rodas"],
     nomeCard: "Escova para Limpeza de Furo de Rodas Vintex",
     titulo: "Escova para Limpeza de Furo de Rodas",
     subtitulo: "Linha Vintex by Vonixx • Acessório para Rodas",
@@ -1138,6 +1210,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Aplique o limpador de rodas na roda fria.<br>2. Passe a escova entre os raios e no interior da roda.<br>3. Enxágue a roda e a escova com bastante água."
   },
   "escovapneu": {
+    categoria: ["Acessórios", "Pneus e Rodas"],
     nomeCard: "Escova para Limpeza de Pneus Vonixx",
     titulo: "Escova para Limpeza de Pneus",
     subtitulo: "Linha Vonixx • Acessório para Pneus",
@@ -1154,6 +1227,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Aplique o limpador de pneus no pneu.<br>2. Esfregue com a escova até a sujeira se soltar.<br>3. Enxágue com bastante água."
   },
   "intense": {
+    categoria: ["Plásticos", "Interior"],
     nomeCard: "Intense Renovador de Plásticos Internos 500ml Vonixx",
     titulo: "Intense Renovador de Plásticos Internos 500ml",
     subtitulo: "Linha Vonixx • Renovador com Proteção UV",
@@ -1170,6 +1244,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Certifique-se de que a superfície está limpa e seca.<br>2. Aplique uma pequena quantidade com aplicador de microfibra.<br>3. Espalhe até cobrir toda a peça.<br>4. Remova excesso ou manchas com microfibra limpa e seca."
   },
   "izer": {
+    categoria: ["Pneus e Rodas", "Lavagem"],
     nomeCard: "Izer Descontaminante Ferroso Vonixx",
     titulo: "Izer Descontaminante Ferroso",
     subtitulo: "Linha Vonixx • Descontaminação Ferrosa de pH Neutro",
@@ -1186,6 +1261,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Verifique se a superfície está fria.<br>2. Pulverize uma pequena quantidade.<br>3. Aguarde 2 a 3 minutos até aparecer a cor roxa.<br>4. Esfregue com escova, pincel ou luva de microfibra.<br>5. Enxágue com lavadora de alta pressão.<br>⚠️ <strong>Atenção:</strong> Não indicado para superfícies zincadas."
   },
   "kit3panos": {
+    categoria: ["Acessórios"],
     nomeCard: "Kit 3 Panos de Microfibra Vintex 40x35cm 220gsm",
     titulo: "Kit 3 Panos de Microfibra Vintex 40x35cm 220gsm",
     subtitulo: "Linha Vintex by Vonixx • Kit Multiuso",
@@ -1202,6 +1278,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Use seco para acabamento ou levemente úmido para limpeza.<br>2. Lave separado de outros tecidos, sem amaciante.<br>3. Deixe secar à sombra."
   },
   "kit3tacos": {
+    categoria: ["Acessórios"],
     nomeCard: "Kit 3 Tacos Aplicadores",
     titulo: "Kit 3 Tacos Aplicadores",
     subtitulo: "Acessório de Aplicação • Kit com 3 Unidades",
@@ -1218,6 +1295,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Envolva o taco com a microfibra suede, se o produto pedir.<br>2. Aplique algumas gotas do produto.<br>3. Espalhe em movimentos cruzados, área por área."
   },
   "lavaautos": {
+    categoria: ["Lavagem"],
     nomeCard: "Lava Autos Vintex Shampoo Automotivo pH Neutro",
     titulo: "Lava Autos Vintex Shampoo Automotivo pH Neutro",
     subtitulo: "Linha Vintex by Vonixx • Shampoo Automotivo",
@@ -1234,6 +1312,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Faça a pré-lavagem para retirar o excesso de sujeira.<br>2. Dilua no balde conforme indicado no rótulo.<br>3. Lave com luva de microfibra, de cima para baixo.<br>4. Enxágue bem e seque."
   },
   "limpavidros": {
+    categoria: ["Vidros"],
     nomeCard: "Limpa Vidros Vintex 500ml",
     titulo: "Limpa Vidros Vintex 500ml",
     subtitulo: "Linha Vintex by Vonixx • Limpeza e Visibilidade Total",
@@ -1250,6 +1329,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Pulverize no vidro ou na microfibra.<br>2. Espalhe com uma microfibra limpa.<br>3. Finalize com outra microfibra seca."
   },
   "luster": {
+    categoria: ["Proteção"],
     nomeCard: "Luster Cera Limpadora Spray 500ml Vonixx",
     titulo: "Luster Cera Limpadora Spray com SiO2 e Carnaúba 500ml",
     subtitulo: "Linha Vonixx • Limpeza Leve, Brilho e Proteção",
@@ -1266,6 +1346,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Agite bem antes de usar.<br>2. Com o veículo lavado e seco, pulverize em áreas de até 60 × 60 cm.<br>3. Espalhe com uma microfibra limpa e seca.<br>4. Finalize logo em seguida com outra microfibra seca."
   },
   "spell": {
+    categoria: ["Proteção", "Lavagem"],
     nomeCard: "Spell 2.0 Selante Sem Toque 500ml Vonixx",
     titulo: "Spell 2.0 Selante Sem Toque 500ml",
     subtitulo: "Linha Vonixx • Touchless Sealant",
@@ -1282,6 +1363,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Após a lavagem, mantenha o veículo molhado.<br>2. Pulverize uniformemente em até 1/4 do veículo.<br>3. Ative com jato de alta pressão.<br>4. Repita até concluir e seque completamente.<br>⚠️ <strong>Importante:</strong> Não aplicar em superfícies secas."
   },
   "vmol": {
+    categoria: ["Lavagem"],
     nomeCard: "V-Mol Lava Autos Desincrustante Vonixx",
     titulo: "V-Mol Lava Autos Desincrustante",
     subtitulo: "Linha Vonixx • Shampoo para Limpeza Pesada",
@@ -1298,6 +1380,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Dilua conforme o nível de sujeira.<br>2. Aplique sobre o veículo e lave com luva ou esponja.<br>3. Enxágue completamente com água.<br>4. Seque todo o veículo para evitar manchas.<br>🧪 <strong>Diluição:</strong> Leve/manutenção 1:100 | Média 1:50 | Pesada 1:10."
   },
   "aplicadormicrofibra": {
+    categoria: ["Acessórios"],
     nomeCard: "Aplicador de Microfibra com Encaixe de Mão Vonixx",
     titulo: "Aplicador de Microfibra com Encaixe de Mão",
     subtitulo: "Linha Vonixx • Perfeito para Aplicação de Ceras",
@@ -1314,6 +1397,7 @@ descricao: "O Hydrox Fast é um selante hidrorreativo de aplicação rápida e s
     aplicacao: "1. Encaixe a mão no bolso do aplicador.<br>2. Coloque uma pequena quantidade do produto.<br>3. Espalhe suavemente sobre a superfície.<br>4. Após o uso, lave e deixe secar à sombra."
   },
   "quant": {
+    categoria: ["Acessórios"],
     nomeCard: "Quant PEAD Pulverizador de Diluição 500ml Vonixx",
     titulo: "Quant PEAD Pulverizador de Diluição 500ml",
     subtitulo: "Linha Vonixx • Pulverizador Graduado",
