@@ -190,4 +190,6 @@
   }
 
   renderizar("");
+  // loja.js chama isto quando o estoque da planilha chega
+  window.RonayGrade = { atualizar: function () { renderizar(buscaInput ? buscaInput.value : ""); } };
 })();

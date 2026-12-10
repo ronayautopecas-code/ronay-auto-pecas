@@ -4,12 +4,15 @@
 //  2) Tamanho escolhido: na página do produto, o cliente toca no tamanho e ele vai junto na cotação.
 //  3) Rodapé com endereço, horário e Instagram da loja.
 //  4) Contador de cliques (GoatCounter). Fica desligado até preencher GOATCOUNTER abaixo.
+//  5) Estoque pela planilha do Google: Status e "Tamanhos sem estoque" de cada produto vêm da
+//     planilha PLANILHA_ID (aba "Estoque") e substituem o que está no produtos.js.
 // Para usar: <script src="loja.js"></script> antes do </body> (nas pastas: "../loja.js"),
 // depois do produtos.js e do grade.js.
 (function () {
   // ======== CONFIGURAÇÃO ========
   const WHATSAPP_LOJA = "5511985823312";      // recebe as cotações e os orçamentos
   const GOATCOUNTER = "";                     // ex.: "ronay" (o código da conta em goatcounter.com)
+  const PLANILHA_ID = "1ZTKlxJhd51n7Y1J1StmB6q-dGGINQq3JB-QW7eZYFHY"; // planilha "Estoque do Catálogo Online - Ronay"
   const LOJA = {
     nome: "Ronay Auto Peças e Casa da Borracha",
     endereco: "R. Fernando Pessoa, 1126 – Vila Santo Antônio, Jandira – SP, 06622-175",
@@ -59,13 +62,28 @@
     marcarBotoes();
   }
 
+  function chaveTam(s) { return String(s || "").toLowerCase().replace(/\s+/g, "").replace(/\./g, ","); }
   function tamanhosDo(item) {
     if (!item || item.tamanho == null) return [];
+    let lista;
     if (Array.isArray(item.tamanho)) {
-      return item.tamanho.map(function (t) { return { nome: t.nome, estoque: t.estoque !== false }; });
+      lista = item.tamanho.map(function (t) { return { nome: t.nome, estoque: t.estoque !== false }; });
+    } else {
+      lista = String(item.tamanho).split("•").map(function (s) { return s.trim(); })
+        .filter(Boolean).map(function (n) { return { nome: n, estoque: true }; });
     }
-    return String(item.tamanho).split("•").map(function (s) { return s.trim(); })
-      .filter(Boolean).map(function (n) { return { nome: n, estoque: true }; });
+    // Tamanhos sem estoque vindos da planilha, ex.: "500 ml, 1,5L" (a vírgula do 1,5 não atrapalha)
+    if (item.tamanhosSemEstoque) {
+      let resto = "," + chaveTam(item.tamanhosSemEstoque).replace(/;/g, ",") + ",";
+      lista.slice().sort(function (a, b) { return chaveTam(b.nome).length - chaveTam(a.nome).length; })
+        .forEach(function (t) {
+          const k = "," + chaveTam(t.nome) + ",";
+          const i = resto.indexOf(k);
+          t.estoque = i === -1;
+          if (i !== -1) resto = resto.slice(0, i) + resto.slice(i + k.length - 1);
+        });
+    }
+    return lista;
   }
   function tamanhoPadrao(item) {
     const lista = tamanhosDo(item);
@@ -104,6 +122,87 @@
     lista[i].qtd -= 1;
     if (lista[i].qtd <= 0) lista.splice(i, 1);
     salvar(lista);
+  }
+
+  // ---------- Estoque pela planilha ----------
+  const CHAVE_ESTOQUE = "ronay_estoque_v1";
+  const NOMES_PASTA = { vonixx: "vonixx", oleos: "oleos", pecas: "pecas" };
+  function semAcento(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
+
+  function lerCSV(texto) {
+    const linhas = []; let linha = []; let campo = ""; let aspas = false;
+    for (let i = 0; i < texto.length; i++) {
+      const c = texto[i];
+      if (aspas) {
+        if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
+        else if (c === '"') aspas = false;
+        else campo += c;
+      } else if (c === '"') aspas = true;
+      else if (c === ",") { linha.push(campo); campo = ""; }
+      else if (c === "\n") { linha.push(campo); linhas.push(linha); linha = []; campo = ""; }
+      else if (c !== "\r") campo += c;
+    }
+    if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
+    return linhas;
+  }
+
+  // Converte o CSV da planilha em { "vonixx:acidus": { sem: true, tams: [...] }, ... }
+  function mapaEstoque(csv) {
+    const linhas = lerCSV(csv);
+    if (!linhas.length) return null;
+    const cab = linhas[0].map(semAcento);
+    const iCat = cab.indexOf("catalogo"), iCod = cab.indexOf("codigo"), iSt = cab.indexOf("status");
+    const iTam = cab.indexOf("tamanhos sem estoque");
+    if (iCat === -1 || iCod === -1 || iSt === -1) return null;
+    const mapa = {};
+    linhas.slice(1).forEach(function (l) {
+      const cat = NOMES_PASTA[semAcento(l[iCat])];
+      const cod = String(l[iCod] || "").trim();
+      if (!cat || !cod) return;
+      mapa[cat + ":" + cod] = {
+        sem: semAcento(l[iSt]) === "sem estoque",
+        tams: iTam === -1 ? "" : String(l[iTam] || "").trim()
+      };
+    });
+    return mapa;
+  }
+
+  function aplicarEstoque(mapa) {
+    if (!mapa || typeof produtos === "undefined" || !pasta) return false;
+    let mudou = false;
+    Object.keys(produtos).forEach(function (id) {
+      const info = mapa[pasta + ":" + id];
+      if (!info) return;
+      const item = produtos[id];
+      const status = info.sem ? "Sem estoque" : "✔ Pronta Entrega";
+      if (item.status !== status || (item.tamanhosSemEstoque || "") !== info.tams) mudou = true;
+      item.status = status;
+      item.tamanhosSemEstoque = info.tams;
+    });
+    return mudou;
+  }
+
+  const aoMudarEstoque = [];
+  (function carregarEstoque() {
+    if (!PLANILHA_ID || typeof produtos === "undefined" || !pasta) return;
+    try {
+      const salvo = JSON.parse(localStorage.getItem(CHAVE_ESTOQUE) || "null");
+      if (salvo && salvo.mapa) aplicarEstoque(salvo.mapa);
+    } catch (e) { /* sem cache */ }
+    const url = "https://docs.google.com/spreadsheets/d/" + PLANILHA_ID +
+      "/gviz/tq?tqx=out:csv&sheet=Estoque&t=" + Math.floor(Date.now() / 60000);
+    fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(function (csv) {
+        const mapa = mapaEstoque(csv);
+        if (!mapa) return;
+        try { localStorage.setItem(CHAVE_ESTOQUE, JSON.stringify({ mapa: mapa, em: Date.now() })); } catch (e) { /* ok */ }
+        if (aplicarEstoque(mapa)) aoMudarEstoque.forEach(function (f) { f(); });
+      })
+      .catch(function () { /* sem planilha: fica o que está no produtos.js */ });
+  })();
+  if (window.RonayGrade) {
+    window.RonayGrade.atualizar();
+    aoMudarEstoque.push(function () { window.RonayGrade.atualizar(); });
   }
 
   // ---------- Estilos ----------
@@ -311,14 +410,23 @@
     const item = produtos[id];
     if (!item) return;
 
-    const tams = tamanhosDo(item);
     let escolhido = tamanhoPadrao(item);
+    const badge = document.querySelector(".product-info .badge-status");
 
     function atualizarCotar() {
       const texto = "Olá! Gostaria de cotar o " + item.titulo + (escolhido ? " — " + escolhido : "");
       cotar.href = "https://wa.me/" + WHATSAPP_LOJA + "?text=" + encodeURIComponent(texto);
     }
 
+    function montar() {
+    const tams = tamanhosDo(item);
+    const atual = tams.find(function (t) { return t.nome === escolhido; });
+    if (!atual || !atual.estoque) escolhido = tamanhoPadrao(item);
+    if (badge) {
+      const sem = item.status === "Sem estoque";
+      badge.textContent = sem ? "✖ Fora de Estoque" : "✔ Em Estoque / Pronta Entrega";
+      badge.classList.toggle("sem-estoque", sem);
+    }
     if (tams.length > 1) {
       caixa.innerHTML = "";
       tams.forEach(function (t) {
@@ -341,6 +449,9 @@
       caixa.appendChild(dica);
     }
     atualizarCotar();
+    }
+    montar();
+    aoMudarEstoque.push(montar);
     cotar.dataset.contar = "cotar/" + pasta + "/" + id;
     cotar.dataset.contarTitulo = "Cotar: " + (item.nomeCard || item.titulo);
 
