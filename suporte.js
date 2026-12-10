@@ -1,7 +1,6 @@
 // Botão flutuante "Suporte / Dúvidas" que abre o WhatsApp da loja.
 // Para usar: <script src="suporte.js"></script> antes do </body> (nas pastas: "../suporte.js").
-// Na página de um produto (produto.html) também coloca, abaixo do "Cotar no WhatsApp",
-// o botão "Tirar dúvida sobre este produto", já com o nome do produto na mensagem.
+// Na página de um produto, a mensagem já leva o nome do produto.
 (function () {
   const WHATSAPP = "5511947877735";
 
@@ -24,10 +23,6 @@
     "box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .2s ease,background-color .2s ease}" +
     ".zap-suporte:hover{background:#1eb954;transform:translateY(-2px)}" +
     ".zap-suporte svg{width:20px;height:20px;flex-shrink:0}" +
-    ".zap-duvida-produto{display:block;text-align:center;margin-top:.75rem;padding:.8rem 1.25rem;border-radius:8px;" +
-    "border:1.5px solid #25d366;color:#4ade80;text-decoration:none;font-weight:700;font-size:.95rem;" +
-    "transition:background-color .2s ease}" +
-    ".zap-duvida-produto:hover{background:rgba(37,211,102,.12)}" +
     "@media (max-width:640px){.zap-suporte{padding:12px 14px;font-size:13px}}";
   document.head.appendChild(estilo);
 
@@ -43,14 +38,4 @@
   botao.innerHTML = icone + "<span>Suporte / Dúvidas</span>";
   document.body.appendChild(botao);
 
-  const cotar = document.getElementById("prod-zap");
-  if (cotar && nomeProduto) {
-    const duvida = document.createElement("a");
-    duvida.className = "zap-duvida-produto";
-    duvida.href = linkZap(mensagem);
-    duvida.target = "_blank";
-    duvida.rel = "noopener noreferrer";
-    duvida.textContent = "Tirar dúvida sobre este produto";
-    cotar.insertAdjacentElement("afterend", duvida);
-  }
 })();
