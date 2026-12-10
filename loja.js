@@ -1,5 +1,5 @@
 // Recursos da loja usados em todas as páginas do catálogo:
-//  1) Orçamento: o cliente junta vários produtos (botão "+" nos cartões ou "Adicionar ao orçamento"
+//  1) Carrinho: o cliente junta vários produtos (seletor − n + nos cartões ou "Adicionar ao carrinho"
 //     na página do produto) e envia tudo numa mensagem só pelo WhatsApp da loja.
 //  2) Tamanho escolhido: na página do produto, o cliente toca no tamanho e ele vai junto na cotação.
 //  3) Rodapé com endereço, horário e Instagram da loja.
@@ -73,7 +73,8 @@
     return (ok[0] || lista[0] || { nome: "" }).nome;
   }
 
-  function adicionar(id, tamanho) {
+  function adicionar(id, tamanho, quantidade) {
+    const n = Math.max(1, quantidade || 1);
     if (typeof produtos === "undefined" || !produtos[id]) return;
     const item = produtos[id];
     const tams = tamanhosDo(item).map(function (t) { return t.nome; });
@@ -81,16 +82,28 @@
     const lista = ler();
     const chave = pasta + ":" + id + ":" + tam;
     const existente = lista.find(function (x) { return x.chave === chave; });
-    if (existente) existente.qtd += 1;
+    if (existente) existente.qtd += n;
     else lista.push({
       chave: chave, pasta: pasta, id: id,
       nome: item.nomeCard || item.titulo,
       imagem: new URL(item.imagem, location.href).href,
-      tamanhos: tams, tamanho: tam, qtd: 1
+      tamanhos: tams, tamanho: tam, qtd: n
     });
     salvar(lista);
-    avisar("Adicionado ao orçamento");
-    contar("orcamento/adicionar/" + pasta + "/" + id, "Orçamento +: " + (item.nomeCard || item.titulo));
+    avisar("Adicionado ao carrinho");
+    contar("carrinho/adicionar/" + pasta + "/" + id, "Carrinho +: " + (item.nomeCard || item.titulo));
+  }
+
+  // Tira 1 unidade do tamanho padrão do produto (usado pelo "−" dos cartões)
+  function diminuir(id) {
+    if (typeof produtos === "undefined" || !produtos[id]) return;
+    const chave = pasta + ":" + id + ":" + tamanhoPadrao(produtos[id]);
+    const lista = ler();
+    const i = lista.findIndex(function (x) { return x.chave === chave; });
+    if (i === -1) return;
+    lista[i].qtd -= 1;
+    if (lista[i].qtd <= 0) lista.splice(i, 1);
+    salvar(lista);
   }
 
   // ---------- Estilos ----------
@@ -131,7 +144,12 @@
     ".tam-escolha{cursor:pointer;font-family:inherit}" +
     ".tam-escolha.escolhido{background:var(--accent,#38bdf8)!important;color:#04111f!important}" +
     ".tam-dica{font-size:.78rem;color:#94a3b8;margin-top:.15rem}" +
-    ".btn-add-orc{display:block;width:100%;margin-top:.75rem;padding:.8rem 1.25rem;border-radius:8px;border:1.5px solid rgba(255,255,255,.2);background:transparent;" +
+    ".add-linha{display:flex;gap:.6rem;margin-top:.75rem;align-items:stretch}" +
+    ".qtd-prod{display:inline-flex;align-items:center;border:1.5px solid rgba(255,255,255,.2);border-radius:8px;overflow:hidden;flex-shrink:0}" +
+    ".qtd-prod button{width:40px;height:100%;min-height:46px;background:transparent;border:none;color:#f8fafc;font-size:1.25rem;font-weight:700;cursor:pointer;font-family:inherit}" +
+    ".qtd-prod button:hover{background:rgba(255,255,255,.08)}" +
+    ".qtd-prod .n{min-width:32px;text-align:center;font-weight:700;font-size:1rem}" +
+    ".btn-add-orc{flex:1;display:block;width:100%;padding:.8rem 1.25rem;border-radius:8px;border:1.5px solid rgba(255,255,255,.2);background:transparent;" +
     "color:#f8fafc;font-weight:700;font-size:.95rem;cursor:pointer;font-family:inherit;transition:all .2s ease}" +
     ".btn-add-orc:hover{border-color:var(--accent,#38bdf8);color:var(--accent,#38bdf8)}" +
     ".rodape-loja{position:relative;z-index:1;max-width:1120px;margin:2.5rem auto 0;padding:1.5rem 1rem;border-top:1px solid rgba(255,255,255,.08);" +
@@ -145,25 +163,25 @@
   const pilula = document.createElement("button");
   pilula.type = "button";
   pilula.className = "orc-pilula";
-  pilula.innerHTML = '<span>🧾 Orçamento</span><span class="n">0</span>';
+  pilula.innerHTML = '<span>🛒 Carrinho</span><span class="n">0</span>';
   document.body.appendChild(pilula);
 
   const fundo = document.createElement("div");
   fundo.className = "orc-fundo";
   const painel = document.createElement("aside");
   painel.className = "orc-painel";
-  painel.setAttribute("aria-label", "Meu orçamento");
+  painel.setAttribute("aria-label", "Meu carrinho");
   painel.innerHTML =
-    '<div class="orc-topo"><h3>Meu orçamento</h3><button type="button" class="orc-fechar" aria-label="Fechar">×</button></div>' +
+    '<div class="orc-topo"><h3>🛒 Meu carrinho</h3><button type="button" class="orc-fechar" aria-label="Fechar">×</button></div>' +
     '<div class="orc-lista"></div>' +
-    '<div class="orc-rodape"><a class="orc-enviar" target="_blank" rel="noopener noreferrer">Enviar orçamento no WhatsApp</a>' +
-    '<button type="button" class="orc-limpar">Limpar orçamento</button></div>';
+    '<div class="orc-rodape"><a class="orc-enviar" target="_blank" rel="noopener noreferrer">Enviar carrinho no WhatsApp</a>' +
+    '<button type="button" class="orc-limpar">Esvaziar carrinho</button></div>';
   document.body.appendChild(fundo);
   document.body.appendChild(painel);
   const listaEl = painel.querySelector(".orc-lista");
   const enviarEl = painel.querySelector(".orc-enviar");
 
-  function abrir() { document.documentElement.classList.add("orc-aberto"); desenharPainel(); contar("orcamento/abrir", "Orçamento: abrir"); }
+  function abrir() { document.documentElement.classList.add("orc-aberto"); desenharPainel(); contar("carrinho/abrir", "Carrinho: abrir"); }
   function fechar() { document.documentElement.classList.remove("orc-aberto"); }
   pilula.addEventListener("click", abrir);
   fundo.addEventListener("click", fechar);
@@ -186,7 +204,7 @@
     const lista = ler();
     listaEl.innerHTML = "";
     if (!lista.length) {
-      listaEl.innerHTML = '<p class="orc-vazio">Seu orçamento está vazio.<br>Toque no <strong>+</strong> dos produtos para adicionar.</p>';
+      listaEl.innerHTML = '<p class="orc-vazio">Seu carrinho está vazio.<br>Use o <strong>+</strong> dos produtos para adicionar.</p>';
     }
     lista.forEach(function (x, i) {
       const linha = document.createElement("div");
@@ -238,7 +256,7 @@
   }
   enviarEl.addEventListener("click", function () {
     const lista = ler();
-    contar("orcamento/enviar", "Orçamento enviado (" + lista.length + " itens)");
+    contar("carrinho/enviar", "Carrinho enviado (" + lista.length + " itens)");
   });
 
   function atualizarPilula() {
@@ -248,11 +266,17 @@
   }
 
   function marcarBotoes() {
-    const ids = ler().filter(function (x) { return x.pasta === pasta; }).map(function (x) { return x.id; });
-    document.querySelectorAll(".btn-orc[data-orc-id]").forEach(function (b) {
-      const dentro = ids.indexOf(b.dataset.orcId) !== -1;
-      b.classList.toggle("no-orcamento", dentro);
-      b.textContent = dentro ? "✓" : "+";
+    if (typeof produtos === "undefined") return;
+    const lista = ler();
+    document.querySelectorAll(".qtd-card[data-orc-id]").forEach(function (c) {
+      const id = c.dataset.orcId;
+      const item = produtos[id];
+      if (!item) return;
+      const chave = pasta + ":" + id + ":" + tamanhoPadrao(item);
+      const linha = lista.find(function (x) { return x.chave === chave; });
+      const q = linha ? linha.qtd : 0;
+      c.querySelector(".n").textContent = q;
+      c.classList.toggle("ativo", q > 0);
     });
   }
 
@@ -268,12 +292,14 @@
     tempoAviso = setTimeout(function () { aviso.classList.remove("on"); }, 1800);
   }
 
-  // Botão "+" dos cartões da grade
+  // Seletor − n + dos cartões da grade
   document.addEventListener("click", function (e) {
-    const b = e.target.closest(".btn-orc[data-orc-id]");
+    const b = e.target.closest(".qtd-card button");
     if (!b) return;
     e.preventDefault();
-    adicionar(b.dataset.orcId);
+    const id = b.closest(".qtd-card").dataset.orcId;
+    if (b.classList.contains("mais")) adicionar(id);
+    else diminuir(id);
   });
 
   // ---------- Página do produto: escolher tamanho + adicionar ao orçamento ----------
@@ -318,12 +344,21 @@
     cotar.dataset.contar = "cotar/" + pasta + "/" + id;
     cotar.dataset.contarTitulo = "Cotar: " + (item.nomeCard || item.titulo);
 
-    const add = document.createElement("button");
-    add.type = "button";
-    add.className = "btn-add-orc";
-    add.textContent = "+ Adicionar ao orçamento";
-    add.addEventListener("click", function () { adicionar(id, escolhido); });
-    cotar.insertAdjacentElement("afterend", add);
+    let quantos = 1;
+    const linhaAdd = document.createElement("div");
+    linhaAdd.className = "add-linha";
+    linhaAdd.innerHTML =
+      '<div class="qtd-prod" role="group" aria-label="Quantidade"><button type="button" class="menos" aria-label="Diminuir">−</button>' +
+      '<span class="n">1</span><button type="button" class="mais" aria-label="Aumentar">+</button></div>' +
+      '<button type="button" class="btn-add-orc">🛒 Adicionar ao carrinho</button>';
+    const nEl = linhaAdd.querySelector(".n");
+    linhaAdd.querySelector(".menos").addEventListener("click", function () { quantos = Math.max(1, quantos - 1); nEl.textContent = quantos; });
+    linhaAdd.querySelector(".mais").addEventListener("click", function () { quantos += 1; nEl.textContent = quantos; });
+    linhaAdd.querySelector(".btn-add-orc").addEventListener("click", function () {
+      adicionar(id, escolhido, quantos);
+      quantos = 1; nEl.textContent = 1;
+    });
+    cotar.insertAdjacentElement("afterend", linhaAdd);
   })();
 
   // ---------- Rodapé da loja ----------

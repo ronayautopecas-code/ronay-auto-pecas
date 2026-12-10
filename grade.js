@@ -3,7 +3,7 @@
 // Campo opcional "nomeCard": nome curto exibido no cartão e no WhatsApp (se faltar, usa "titulo").
 // Campo opcional "categoria": lista de categorias, ex.: ["Lavagem", "Acessórios"].
 //   Se algum produto da pasta tiver categoria, aparecem os botões de filtro acima da grade.
-// O botão "+" de cada cartão adiciona o produto ao orçamento (ver loja.js).
+// O seletor − n + de cada cartão coloca o produto no carrinho (ver loja.js).
 (function () {
   const WHATSAPP = "5511985823312";
   const grade = document.getElementById("grade");
@@ -84,13 +84,16 @@
   // ---------- Grade ----------
   const estiloCard = document.createElement("style");
   estiloCard.textContent =
-    ".card-acoes{display:flex;gap:.45rem;padding:0 .85rem .85rem}" +
-    ".card-acoes .btn-zap{flex:1}" +
-    ".btn-orc{flex-shrink:0;width:42px;border-radius:6px;border:1.5px solid rgba(255,255,255,.18);background:transparent;" +
-    "color:#e2e8f0;font-size:1.25rem;font-weight:700;line-height:1;cursor:pointer;transition:all .2s ease;font-family:inherit}" +
-    ".btn-orc:hover{border-color:var(--accent,#38bdf8);color:var(--accent,#38bdf8)}" +
-    ".btn-orc.no-orcamento{background:var(--accent,#38bdf8);border-color:var(--accent,#38bdf8);color:#04111f}" +
-    "@media (max-width:640px){.card-acoes{padding:0 .65rem .65rem;gap:.35rem}.card-acoes .btn-zap{font-size:.8rem;padding:.6rem .3rem}.zap-extra{display:none}.btn-orc{width:36px}}";
+    ".card-acoes{display:flex;gap:.45rem;padding:0 .85rem .85rem;align-items:stretch}" +
+    ".card-acoes .btn-zap{flex:1;display:flex;align-items:center;justify-content:center}" +
+    ".qtd-card{flex-shrink:0;display:inline-flex;align-items:center;border:1.5px solid rgba(255,255,255,.18);border-radius:6px;overflow:hidden}" +
+    ".qtd-card button{width:30px;height:100%;min-height:34px;background:transparent;border:none;color:#e2e8f0;font-size:1.1rem;font-weight:700;cursor:pointer;font-family:inherit;transition:background-color .2s ease}" +
+    ".qtd-card button:hover{background:rgba(255,255,255,.08)}" +
+    ".qtd-card .n{min-width:24px;text-align:center;font-size:.9rem;font-weight:700;color:#f8fafc}" +
+    ".qtd-card.ativo{border-color:var(--accent,#38bdf8)}" +
+    ".qtd-card.ativo .n{color:var(--accent,#38bdf8)}" +
+    "@media (max-width:640px){.card-acoes{padding:0 .65rem .65rem;gap:.35rem}.card-acoes .btn-zap{font-size:.8rem;padding:.55rem .3rem}" +
+    ".qtd-card button{width:26px}.qtd-card .n{min-width:18px;font-size:.82rem}}";
   document.head.appendChild(estiloCard);
 
   function renderizar(filtro) {
@@ -149,19 +152,19 @@
       zap.target = "_blank";
       zap.rel = "noopener noreferrer";
       zap.className = "btn-zap";
-      zap.innerHTML = 'Cotar<span class="zap-extra"> no WhatsApp</span>';
+      zap.textContent = "Cotar";
+      zap.title = "Cotar no WhatsApp";
       zap.dataset.contar = "cotar/" + id;
       zap.dataset.contarTitulo = "Cotar: " + nome;
       acoes.appendChild(zap);
 
-      const orc = document.createElement("button");
-      orc.type = "button";
-      orc.className = "btn-orc";
-      orc.dataset.orcId = id;
-      orc.textContent = "+";
-      orc.title = "Adicionar ao orçamento";
-      orc.setAttribute("aria-label", "Adicionar " + nome + " ao orçamento");
-      acoes.appendChild(orc);
+      const qtd = document.createElement("div");
+      qtd.className = "qtd-card";
+      qtd.dataset.orcId = id;
+      qtd.setAttribute("role", "group");
+      qtd.setAttribute("aria-label", "Quantidade de " + nome + " no carrinho");
+      qtd.innerHTML = '<button type="button" class="menos" aria-label="Diminuir">−</button><span class="n">0</span><button type="button" class="mais" aria-label="Aumentar">+</button>';
+      acoes.appendChild(qtd);
 
       card.appendChild(link);
       card.appendChild(acoes);
